@@ -1,0 +1,45 @@
+{
+  "stylesheet": "styles/webview.css",
+  "documents": {
+    "/legal/copyright": {
+      "title": "コピーライト",
+      "file": "legal/copyright",
+      "sha256": "8257465a4b84d160a5ab50aadd2c5ee3fa6722fc519ef105e99748ef29cf6157"
+    },
+    "/legal/credits": {
+      "title": "クレジット",
+      "file": "legal/credits",
+      "sha256": "104cf5b22ba15651f5e61f76ccf7a82ed38c370a91563b858eca6a362b3cbb90"
+    },
+    "/legal/privacy": {
+      "title": "クレジット",
+      "file": "legal/privacy",
+      "sha256": "7e0b36c32d74fb4639959ed1f3229fbc27ba3e9db494834972eb9392410cac4a"
+    },
+    "/legal/law/settlement": {
+      "title": "資金決済法に基づく表記",
+      "file": "legal/law/settlement",
+      "sha256": "41ec835463e45003427e4f74cb41c028e7ffb51a0ea5612810efb041fb00a1c9"
+    },
+    "/legal/law/transaction": {
+      "title": "特定商取引法に基づく表記",
+      "file": "legal/law/transaction",
+      "sha256": "75bff4dc75a0d70ff772e82893851a7dd58389496fbf3568c8614dd3d0313ed8"
+    },
+    "/legal/law/transaction_ios": {
+      "title": "特定商取引法に基づく表記",
+      "file": "legal/law/transaction_ios",
+      "sha256": "8de40b94a1a7c8b86968142c84a676e8416a78db59c4154236761b7954df94a4"
+    },
+    "/legal/law/transaction_android": {
+      "title": "特定商取引法に基づく表記",
+      "file": "legal/law/transaction_android",
+      "sha256": "f63ab4e4ebe0fbeee8dc80af2854583014d350c1c08ba5ac54a88dbeb0ede6e8"
+    },
+    "/legal/terms": {
+      "title": "クレジット",
+      "file": "legal/terms",
+      "sha256": "9e20cd7f1782f2a4d291408954cf0cd20fa9647831b92636cf7b99e032170b85"
+    }
+  }
+}

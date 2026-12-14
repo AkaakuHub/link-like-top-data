@@ -1,0 +1,104 @@
+{
+  "select_ticket_list": [
+    {
+      "exchange_ticket_name": "SRセレクトチケット（103期GP PRIZEのみ）",
+      "cards": [
+        {
+          "rarity": "SR",
+          "name": "雨と紫陽花に唄へば",
+          "description": "日野下 花帆"
+        },
+        {
+          "rarity": "SR",
+          "name": "金魚◎花火",
+          "description": "日野下 花帆"
+        },
+        {
+          "rarity": "SR",
+          "name": "金魚◎花火",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "SR",
+          "name": "ドルフィン〰ビーチ",
+          "description": "日野下 花帆"
+        },
+        {
+          "rarity": "SR",
+          "name": "夏めきペイン",
+          "description": "乙宗 梢"
+        },
+        {
+          "rarity": "SR",
+          "name": "yours ever",
+          "description": "藤島 慈"
+        },
+        {
+          "rarity": "SR",
+          "name": "Take It Over",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "SR",
+          "name": "Au Bord du Lac",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "rarity": "SR",
+          "name": "Trick ＆ Cute",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "SR",
+          "name": "喫茶ハスノソラ",
+          "description": "乙宗 梢"
+        },
+        {
+          "rarity": "SR",
+          "name": "ツバサ・ラ・リベルテ",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "rarity": "SR",
+          "name": "プチパティシエール",
+          "description": "藤島 慈"
+        },
+        {
+          "rarity": "SR",
+          "name": "Link to the FUTURE",
+          "description": "夕霧 綴理"
+        },
+        {
+          "rarity": "SR",
+          "name": "迎春 -楽-",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "rarity": "SR",
+          "name": "ミルク",
+          "description": "藤島 慈"
+        },
+        {
+          "rarity": "SR",
+          "name": "節分 -魅-",
+          "description": "乙宗 梢"
+        },
+        {
+          "rarity": "SR",
+          "name": "Pleasure Feather",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "SR",
+          "name": "おしえて♡ティーチャー",
+          "description": "乙宗 梢"
+        },
+        {
+          "rarity": "SR",
+          "name": "抱きしめる花びら",
+          "description": "日野下 花帆"
+        }
+      ]
+    }
+  ]
+}

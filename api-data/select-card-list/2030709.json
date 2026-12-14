@@ -1,0 +1,144 @@
+{
+  "select_ticket_list": [
+    {
+      "exchange_ticket_name": "メンバーシップ【みらくらぱーく！】特典 SRセレクトチケット（通常/GP PRIZEのみ）",
+      "cards": [
+        {
+          "rarity": "SR",
+          "name": "M's One Day",
+          "description": "藤島慈"
+        },
+        {
+          "rarity": "SR",
+          "name": "@いっつぁどりーみんわーるど！",
+          "description": "藤島慈"
+        },
+        {
+          "rarity": "SR",
+          "name": "R's One Day",
+          "description": "大沢瑠璃乃"
+        },
+        {
+          "rarity": "SR",
+          "name": "@いっつぁどりーみんわーるど！",
+          "description": "大沢瑠璃乃"
+        },
+        {
+          "rarity": "SR",
+          "name": "世界中を夢中に",
+          "description": "藤島 慈"
+        },
+        {
+          "rarity": "SR",
+          "name": "世界中を夢中に",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "rarity": "SR",
+          "name": "yours ever",
+          "description": "藤島 慈"
+        },
+        {
+          "rarity": "SR",
+          "name": "ゆのくにガールズ！",
+          "description": "藤島 慈"
+        },
+        {
+          "rarity": "SR",
+          "name": "ゆのくにガールズ！",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "rarity": "SR",
+          "name": "Au Bord du Lac",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "rarity": "SR",
+          "name": "宇宙演舞☆うさぴょん",
+          "description": "藤島 慈"
+        },
+        {
+          "rarity": "SR",
+          "name": "コットン=ユートピア",
+          "description": "藤島 慈"
+        },
+        {
+          "rarity": "SR",
+          "name": "ツバサ・ラ・リベルテ",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "rarity": "SR",
+          "name": "プチパティシエール",
+          "description": "藤島 慈"
+        },
+        {
+          "rarity": "SR",
+          "name": "節分 -艶-",
+          "description": "藤島 慈"
+        },
+        {
+          "rarity": "SR",
+          "name": "迎春 -楽-",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "rarity": "SR",
+          "name": "ミルク",
+          "description": "藤島 慈"
+        },
+        {
+          "rarity": "SR",
+          "name": "春風ブランコ",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "rarity": "SR",
+          "name": "H.S.C.T.☆",
+          "description": "藤島 慈"
+        },
+        {
+          "rarity": "SR",
+          "name": "ジョーショーキリュー",
+          "description": "安養寺 姫芽"
+        },
+        {
+          "rarity": "SR",
+          "name": "AURORA FLOWER",
+          "description": "藤島 慈"
+        },
+        {
+          "rarity": "SR",
+          "name": "AURORA FLOWER",
+          "description": "安養寺 姫芽"
+        },
+        {
+          "rarity": "SR",
+          "name": "Her-bath-rium",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "rarity": "SR",
+          "name": "蒼のツバメ",
+          "description": "安養寺 姫芽"
+        },
+        {
+          "rarity": "SR",
+          "name": "蒼のツバメ",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "rarity": "SR",
+          "name": "Poupée en Lotus",
+          "description": "安養寺 姫芽"
+        },
+        {
+          "rarity": "SR",
+          "name": "ハートにQ",
+          "description": "安養寺 姫芽"
+        }
+      ]
+    }
+  ]
+}

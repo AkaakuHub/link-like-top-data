@@ -1,0 +1,24 @@
+{
+  "select_ticket_list": [
+    {
+      "exchange_ticket_name": "【104期生 Dream Believers】URセレクトチケット",
+      "cards": [
+        {
+          "rarity": "UR",
+          "name": "Dream Believers",
+          "description": "百生 吟子"
+        },
+        {
+          "rarity": "UR",
+          "name": "Dream Believers",
+          "description": "徒町 小鈴"
+        },
+        {
+          "rarity": "UR",
+          "name": "Dream Believers",
+          "description": "安養寺 姫芽"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "select_ticket_list": [
+    {
+      "exchange_ticket_name": "メンバーシップ【スリーズブーケ】特典 《LIMITED》SRセレクトチケット",
+      "cards": [
+        {
+          "rarity": "SR",
+          "name": "謳歌爛漫",
+          "description": "乙宗梢"
+        },
+        {
+          "rarity": "SR",
+          "name": "謳歌爛漫",
+          "description": "日野下花帆"
+        },
+        {
+          "rarity": "SR",
+          "name": "Rose Garden",
+          "description": "乙宗梢"
+        },
+        {
+          "rarity": "SR",
+          "name": "チェリー♫ピクニック",
+          "description": "日野下花帆"
+        },
+        {
+          "rarity": "SR",
+          "name": "アメアガリストリート",
+          "description": "乙宗梢"
+        },
+        {
+          "rarity": "SR",
+          "name": "アメアガリストリート",
+          "description": "日野下花帆"
+        },
+        {
+          "rarity": "SR",
+          "name": "DEEPNESS",
+          "description": "日野下 花帆"
+        },
+        {
+          "rarity": "SR",
+          "name": "ペンギンアイス",
+          "description": "乙宗 梢"
+        },
+        {
+          "rarity": "SR",
+          "name": "眩耀夜行",
+          "description": "乙宗 梢"
+        },
+        {
+          "rarity": "SR",
+          "name": "SPLASH!!!!",
+          "description": "乙宗 梢"
+        },
+        {
+          "rarity": "SR",
+          "name": "素顔のピクセル",
+          "description": "乙宗 梢"
+        },
+        {
+          "rarity": "SR",
+          "name": "素顔のピクセル",
+          "description": "日野下 花帆"
+        },
+        {
+          "rarity": "SR",
+          "name": "Trick ＆ Cute",
+          "description": "乙宗 梢"
+        },
+        {
+          "rarity": "SR",
+          "name": "ツバサ・ラ・リベルテ",
+          "description": "日野下 花帆"
+        },
+        {
+          "rarity": "SR",
+          "name": "冬のおくりもの",
+          "description": "日野下 花帆"
+        },
+        {
+          "rarity": "SR",
+          "name": "Link to the FUTURE",
+          "description": "乙宗 梢"
+        },
+        {
+          "rarity": "SR",
+          "name": "Special Thanks",
+          "description": "乙宗 梢"
+        },
+        {
+          "rarity": "SR",
+          "name": "ハッピー至上主義！",
+          "description": "日野下 花帆"
+        },
+        {
+          "rarity": "SR",
+          "name": "Pleasure Feather",
+          "description": "乙宗 梢"
+        },
+        {
+          "rarity": "SR",
+          "name": "桃節銘記",
+          "description": "日野下 花帆"
+        },
+        {
+          "rarity": "SR",
+          "name": "ハナムスビ",
+          "description": "乙宗 梢"
+        },
+        {
+          "rarity": "SR",
+          "name": "Her-bath-rium",
+          "description": "百生 吟子"
+        }
+      ]
+    }
+  ]
+}

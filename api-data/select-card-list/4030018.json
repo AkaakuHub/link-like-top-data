@@ -1,0 +1,34 @@
+{
+  "select_ticket_list": [
+    {
+      "exchange_ticket_name": "URセレクトチケット（103期GRADUATION）",
+      "cards": [
+        {
+          "rarity": "UR",
+          "name": "桃節銘記",
+          "description": "乙宗 梢"
+        },
+        {
+          "rarity": "UR",
+          "name": "桃節銘記",
+          "description": "夕霧 綴理"
+        },
+        {
+          "rarity": "UR",
+          "name": "抱きしめる花びら",
+          "description": "夕霧 綴理"
+        },
+        {
+          "rarity": "UR",
+          "name": "抱きしめる花びら",
+          "description": "藤島 慈"
+        },
+        {
+          "rarity": "UR",
+          "name": "蓮ノ空女学院スクールアイドルクラブ101期生",
+          "description": "大賀美 沙知"
+        }
+      ]
+    }
+  ]
+}

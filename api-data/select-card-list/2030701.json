@@ -1,0 +1,139 @@
+{
+  "select_ticket_list": [
+    {
+      "exchange_ticket_name": "メンバーシップ【スリーズブーケ】特典 SRセレクトチケット（通常/GP PRIZEのみ）",
+      "cards": [
+        {
+          "rarity": "SR",
+          "name": "Grace Phrase",
+          "description": "乙宗梢"
+        },
+        {
+          "rarity": "SR",
+          "name": "水彩世界",
+          "description": "乙宗梢"
+        },
+        {
+          "rarity": "SR",
+          "name": "水彩世界",
+          "description": "日野下花帆"
+        },
+        {
+          "rarity": "SR",
+          "name": "Reflection in the mirror",
+          "description": "日野下花帆"
+        },
+        {
+          "rarity": "SR",
+          "name": "薫風の調べ",
+          "description": "乙宗梢"
+        },
+        {
+          "rarity": "SR",
+          "name": "雨と紫陽花に唄へば",
+          "description": "日野下 花帆"
+        },
+        {
+          "rarity": "SR",
+          "name": "金魚◎花火",
+          "description": "日野下 花帆"
+        },
+        {
+          "rarity": "SR",
+          "name": "朝顔令嬢",
+          "description": "乙宗 梢"
+        },
+        {
+          "rarity": "SR",
+          "name": "朝顔令嬢",
+          "description": "日野下 花帆"
+        },
+        {
+          "rarity": "SR",
+          "name": "はじける☆オレンジソーダ",
+          "description": "日野下 花帆"
+        },
+        {
+          "rarity": "SR",
+          "name": "ドルフィン〰ビーチ",
+          "description": "日野下 花帆"
+        },
+        {
+          "rarity": "SR",
+          "name": "夏めきペイン",
+          "description": "乙宗 梢"
+        },
+        {
+          "rarity": "SR",
+          "name": "宇宙演舞☆うさぴょん",
+          "description": "日野下 花帆"
+        },
+        {
+          "rarity": "SR",
+          "name": "喫茶ハスノソラ",
+          "description": "乙宗 梢"
+        },
+        {
+          "rarity": "SR",
+          "name": "迎春 -食-",
+          "description": "日野下 花帆"
+        },
+        {
+          "rarity": "SR",
+          "name": "節分 -魅-",
+          "description": "乙宗 梢"
+        },
+        {
+          "rarity": "SR",
+          "name": "おしえて♡ティーチャー",
+          "description": "乙宗 梢"
+        },
+        {
+          "rarity": "SR",
+          "name": "抱きしめる花びら",
+          "description": "日野下 花帆"
+        },
+        {
+          "rarity": "SR",
+          "name": "アオクハルカ",
+          "description": "百生 吟子"
+        },
+        {
+          "rarity": "SR",
+          "name": "織姫草紙",
+          "description": "日野下 花帆"
+        },
+        {
+          "rarity": "SR",
+          "name": "月夜見海月",
+          "description": "乙宗 梢"
+        },
+        {
+          "rarity": "SR",
+          "name": "紅葉乃舞姫",
+          "description": "日野下 花帆"
+        },
+        {
+          "rarity": "SR",
+          "name": "聖夜譚",
+          "description": "百生 吟子"
+        },
+        {
+          "rarity": "SR",
+          "name": "四蓮琴之武",
+          "description": "日野下 花帆"
+        },
+        {
+          "rarity": "SR",
+          "name": "Poupée en Lotus",
+          "description": "百生 吟子"
+        },
+        {
+          "rarity": "SR",
+          "name": "My Lucky Clover",
+          "description": "百生 吟子"
+        }
+      ]
+    }
+  ]
+}

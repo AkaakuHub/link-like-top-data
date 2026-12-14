@@ -1,0 +1,74 @@
+{
+  "select_ticket_list": [
+    {
+      "exchange_ticket_name": "【ライブグランプリ～103期12月度】URセレクトチケット",
+      "cards": [
+        {
+          "rarity": "UR",
+          "name": "雨と紫陽花に唄へば",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "UR",
+          "name": "金魚◎花火",
+          "description": "乙宗 梢"
+        },
+        {
+          "rarity": "UR",
+          "name": "金魚◎花火",
+          "description": "夕霧 綴理"
+        },
+        {
+          "rarity": "UR",
+          "name": "ドルフィン〰ビーチ",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "UR",
+          "name": "夏めきペイン",
+          "description": "日野下 花帆"
+        },
+        {
+          "rarity": "UR",
+          "name": "yours ever",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "rarity": "UR",
+          "name": "Take It Over",
+          "description": "夕霧 綴理"
+        },
+        {
+          "rarity": "UR",
+          "name": "Au Bord du Lac",
+          "description": "藤島 慈"
+        },
+        {
+          "rarity": "UR",
+          "name": "Trick ＆ Cute",
+          "description": "夕霧 綴理"
+        },
+        {
+          "rarity": "UR",
+          "name": "喫茶ハスノソラ",
+          "description": "日野下 花帆"
+        },
+        {
+          "rarity": "UR",
+          "name": "ツバサ・ラ・リベルテ",
+          "description": "藤島 慈"
+        },
+        {
+          "rarity": "UR",
+          "name": "プチパティシエール",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "rarity": "UR",
+          "name": "Link to the FUTURE",
+          "description": "村野 さやか"
+        }
+      ]
+    }
+  ]
+}

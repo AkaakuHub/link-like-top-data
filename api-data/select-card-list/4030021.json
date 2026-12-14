@@ -1,0 +1,39 @@
+{
+  "select_ticket_list": [
+    {
+      "exchange_ticket_name": "メンバーシップ【Edel Note】特典 SRセレクトチケット（通常/GP PRIZEのみ）",
+      "cards": [
+        {
+          "rarity": "SR",
+          "name": "Her-bath-rium",
+          "description": "桂城 泉"
+        },
+        {
+          "rarity": "SR",
+          "name": "魔法少女リズミックハート３",
+          "description": "セラス 柳田 リリエンフェルト"
+        },
+        {
+          "rarity": "SR",
+          "name": "四蓮琴之龍",
+          "description": "桂城 泉"
+        },
+        {
+          "rarity": "SR",
+          "name": "四蓮琴之雀",
+          "description": "セラス 柳田 リリエンフェルト"
+        },
+        {
+          "rarity": "SR",
+          "name": "ドライブ・スペード・クレイジー",
+          "description": "桂城 泉"
+        },
+        {
+          "rarity": "SR",
+          "name": "いちご123",
+          "description": "セラス 柳田 リリエンフェルト"
+        }
+      ]
+    }
+  ]
+}

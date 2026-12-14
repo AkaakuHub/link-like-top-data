@@ -1,0 +1,393 @@
+{
+  "title": "2023 SPRING LIMITED COLLECTION PREMIUM",
+  "giftless": true,
+  "paidlimited": true,
+  "notice": "",
+  "rates": [
+    {
+      "min": 1,
+      "max": 9,
+      "rarities": [
+        {
+          "name": "UR",
+          "odds": 300000
+        },
+        {
+          "name": "SR",
+          "odds": 1800000
+        },
+        {
+          "name": "R",
+          "odds": 7900000
+        }
+      ],
+      "cards": [
+        {
+          "rarity": "UR",
+          "name": "春色ニューデイズ",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": "spring",
+          "odds": 33333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "春色ニューデイズ",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": "spring",
+          "odds": 33333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "スケイプゴート",
+          "description": "村野 さやか",
+          "pickup": false,
+          "limited": "spring",
+          "odds": 33333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "スケイプゴート",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": "spring",
+          "odds": 33333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "Rose Garden",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": "spring",
+          "odds": 33333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "チェリー♫ピクニック",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": "spring",
+          "odds": 33333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "チェリー♫ピクニック",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": "spring",
+          "odds": 33334,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "Holiday∞Holiday",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": "spring",
+          "odds": 33334,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "Holiday∞Holiday",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": "spring",
+          "odds": 33334,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "春色ニューデイズ",
+          "description": "村野 さやか",
+          "pickup": false,
+          "limited": "spring",
+          "odds": 200000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "春色ニューデイズ",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": "spring",
+          "odds": 200000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "謳歌爛漫",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": "spring",
+          "odds": 200000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "謳歌爛漫",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": "spring",
+          "odds": 200000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "Rose Garden",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": "spring",
+          "odds": 200000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "チェリー♫ピクニック",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": "spring",
+          "odds": 200000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "チェリー♫ピクニック",
+          "description": "村野 さやか",
+          "pickup": false,
+          "limited": "spring",
+          "odds": 200000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "Tragic Drops",
+          "description": "村野 さやか",
+          "pickup": false,
+          "limited": "spring",
+          "odds": 200000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "Tragic Drops",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": "spring",
+          "odds": 200000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "オーロラスカイ",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 658333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "オーロラスカイ",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 658333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "オーロラスカイ",
+          "description": "村野 さやか",
+          "pickup": false,
+          "limited": null,
+          "odds": 658333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "オーロラスカイ",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": null,
+          "odds": 658333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "オーロラスカイ",
+          "description": "大沢 瑠璃乃",
+          "pickup": false,
+          "limited": null,
+          "odds": 658333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "オーロラスカイ",
+          "description": "藤島 慈",
+          "pickup": false,
+          "limited": null,
+          "odds": 658333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "華紺青",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 658333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "華紺青",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 658333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "華紺青",
+          "description": "村野 さやか",
+          "pickup": false,
+          "limited": null,
+          "odds": 658334,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "華紺青",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": null,
+          "odds": 658334,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "華紺青",
+          "description": "大沢 瑠璃乃",
+          "pickup": false,
+          "limited": null,
+          "odds": 658334,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "華紺青",
+          "description": "藤島 慈",
+          "pickup": false,
+          "limited": null,
+          "odds": 658334,
+          "IsParallel": false
+        }
+      ],
+      "items": []
+    },
+    {
+      "min": 10,
+      "max": 10,
+      "rarities": [
+        {
+          "name": "UR",
+          "odds": 10000000
+        }
+      ],
+      "cards": [
+        {
+          "rarity": "UR",
+          "name": "春色ニューデイズ",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": "spring",
+          "odds": 1111111,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "春色ニューデイズ",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": "spring",
+          "odds": 1111111,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "スケイプゴート",
+          "description": "村野 さやか",
+          "pickup": false,
+          "limited": "spring",
+          "odds": 1111111,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "スケイプゴート",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": "spring",
+          "odds": 1111111,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "Rose Garden",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": "spring",
+          "odds": 1111111,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "チェリー♫ピクニック",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": "spring",
+          "odds": 1111111,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "チェリー♫ピクニック",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": "spring",
+          "odds": 1111111,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "Holiday∞Holiday",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": "spring",
+          "odds": 1111111,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "Holiday∞Holiday",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": "spring",
+          "odds": 1111112,
+          "IsParallel": false
+        }
+      ],
+      "items": []
+    }
+  ]
+}

@@ -1,0 +1,830 @@
+{
+  "name": "メンバーシップ【スリーズブーケ】",
+  "description": "スリーズブーケのメンバーシップです。",
+  "start_time": "2023-10-01T01:00:00Z",
+  "end_time": "2026-04-06T02:59:59Z",
+  "select_ticket_serieses": [
+    {
+      "id": 2030701,
+      "exchange_ticket_name": "メンバーシップ【スリーズブーケ】特典 SRセレクトチケット（通常/GP PRIZEのみ）",
+      "exchange_cards": [
+        {
+          "id": 10214010,
+          "rarity": 4,
+          "name": "Grace Phrase",
+          "description": "乙宗 梢"
+        },
+        {
+          "id": 10214020,
+          "rarity": 4,
+          "name": "水彩世界",
+          "description": "乙宗 梢"
+        },
+        {
+          "id": 10314010,
+          "rarity": 4,
+          "name": "水彩世界",
+          "description": "日野下 花帆"
+        },
+        {
+          "id": 10314020,
+          "rarity": 4,
+          "name": "Reflection in the mirror",
+          "description": "日野下 花帆"
+        },
+        {
+          "id": 10214040,
+          "rarity": 4,
+          "name": "薫風の調べ",
+          "description": "乙宗 梢"
+        },
+        {
+          "id": 10314060,
+          "rarity": 4,
+          "name": "雨と紫陽花に唄へば",
+          "description": "日野下 花帆"
+        },
+        {
+          "id": 10314080,
+          "rarity": 4,
+          "name": "金魚◎花火",
+          "description": "日野下 花帆"
+        },
+        {
+          "id": 10214080,
+          "rarity": 4,
+          "name": "朝顔令嬢",
+          "description": "乙宗 梢"
+        },
+        {
+          "id": 10314090,
+          "rarity": 4,
+          "name": "朝顔令嬢",
+          "description": "日野下 花帆"
+        },
+        {
+          "id": 10314100,
+          "rarity": 4,
+          "name": "はじける☆オレンジソーダ",
+          "description": "日野下 花帆"
+        },
+        {
+          "id": 10314110,
+          "rarity": 4,
+          "name": "ドルフィン〰ビーチ",
+          "description": "日野下 花帆"
+        },
+        {
+          "id": 10214110,
+          "rarity": 4,
+          "name": "夏めきペイン",
+          "description": "乙宗 梢"
+        },
+        {
+          "id": 10314130,
+          "rarity": 4,
+          "name": "宇宙演舞☆うさぴょん",
+          "description": "日野下 花帆"
+        },
+        {
+          "id": 10214140,
+          "rarity": 4,
+          "name": "喫茶ハスノソラ",
+          "description": "乙宗 梢"
+        },
+        {
+          "id": 10314160,
+          "rarity": 4,
+          "name": "迎春 -食-",
+          "description": "日野下 花帆"
+        },
+        {
+          "id": 10214170,
+          "rarity": 4,
+          "name": "節分 -魅-",
+          "description": "乙宗 梢"
+        },
+        {
+          "id": 10214190,
+          "rarity": 4,
+          "name": "おしえて♡ティーチャー",
+          "description": "乙宗 梢"
+        },
+        {
+          "id": 10314190,
+          "rarity": 4,
+          "name": "抱きしめる花びら",
+          "description": "日野下 花帆"
+        },
+        {
+          "id": 10414010,
+          "rarity": 4,
+          "name": "アオクハルカ",
+          "description": "百生 吟子"
+        },
+        {
+          "id": 10314200,
+          "rarity": 4,
+          "name": "織姫草紙",
+          "description": "日野下 花帆"
+        },
+        {
+          "id": 10214200,
+          "rarity": 4,
+          "name": "月夜見海月",
+          "description": "乙宗 梢"
+        },
+        {
+          "id": 10314210,
+          "rarity": 4,
+          "name": "紅葉乃舞姫",
+          "description": "日野下 花帆"
+        },
+        {
+          "id": 10414020,
+          "rarity": 4,
+          "name": "聖夜譚",
+          "description": "百生 吟子"
+        },
+        {
+          "id": 10314220,
+          "rarity": 4,
+          "name": "四蓮琴之武",
+          "description": "日野下 花帆"
+        },
+        {
+          "id": 10414040,
+          "rarity": 4,
+          "name": "Poupée en Lotus",
+          "description": "百生 吟子"
+        },
+        {
+          "id": 10414050,
+          "rarity": 4,
+          "name": "My Lucky Clover",
+          "description": "百生 吟子"
+        }
+      ]
+    },
+    {
+      "id": 2030702,
+      "exchange_ticket_name": "メンバーシップ【スリーズブーケ】特典 URセレクトチケット（通常/GP PRIZEのみ）",
+      "exchange_cards": [
+        {
+          "id": 10215010,
+          "rarity": 5,
+          "name": "Dream Believers",
+          "description": "乙宗 梢"
+        },
+        {
+          "id": 10315010,
+          "rarity": 5,
+          "name": "Dream Believers",
+          "description": "日野下 花帆"
+        },
+        {
+          "id": 10215030,
+          "rarity": 5,
+          "name": "Reflection in the mirror",
+          "description": "乙宗 梢"
+        },
+        {
+          "id": 10315030,
+          "rarity": 5,
+          "name": "薫風の調べ",
+          "description": "日野下 花帆"
+        },
+        {
+          "id": 10215060,
+          "rarity": 5,
+          "name": "雨と紫陽花に唄へば",
+          "description": "乙宗 梢"
+        },
+        {
+          "id": 10215070,
+          "rarity": 5,
+          "name": "フォーチュンムービー",
+          "description": "乙宗 梢"
+        },
+        {
+          "id": 10315060,
+          "rarity": 5,
+          "name": "フォーチュンムービー",
+          "description": "日野下 花帆"
+        },
+        {
+          "id": 10215090,
+          "rarity": 5,
+          "name": "金魚◎花火",
+          "description": "乙宗 梢"
+        },
+        {
+          "id": 10215100,
+          "rarity": 5,
+          "name": "はじける☆メロンソーダ",
+          "description": "乙宗 梢"
+        },
+        {
+          "id": 10315100,
+          "rarity": 5,
+          "name": "夏めきペイン",
+          "description": "日野下 花帆"
+        },
+        {
+          "id": 10315110,
+          "rarity": 5,
+          "name": "ゆのくにガールズ！",
+          "description": "日野下 花帆"
+        },
+        {
+          "id": 10315140,
+          "rarity": 5,
+          "name": "コットン=ユートピア",
+          "description": "日野下 花帆"
+        },
+        {
+          "id": 10315130,
+          "rarity": 5,
+          "name": "喫茶ハスノソラ",
+          "description": "日野下 花帆"
+        },
+        {
+          "id": 10215150,
+          "rarity": 5,
+          "name": "蓮ノ空歌留多",
+          "description": "乙宗 梢"
+        },
+        {
+          "id": 10315170,
+          "rarity": 5,
+          "name": "蓮ノ空歌留多",
+          "description": "日野下 花帆"
+        },
+        {
+          "id": 10415010,
+          "rarity": 5,
+          "name": "Dream Believers",
+          "description": "百生 吟子"
+        },
+        {
+          "id": 10215180,
+          "rarity": 5,
+          "name": "抱きしめる花びら",
+          "description": "乙宗 梢"
+        },
+        {
+          "id": 10415030,
+          "rarity": 5,
+          "name": "青嵐の鯉流し",
+          "description": "百生 吟子"
+        },
+        {
+          "id": 10315220,
+          "rarity": 5,
+          "name": "アオクハルカ",
+          "description": "日野下 花帆"
+        },
+        {
+          "id": 10215210,
+          "rarity": 5,
+          "name": "アオクハルカ",
+          "description": "乙宗 梢"
+        },
+        {
+          "id": 10415070,
+          "rarity": 5,
+          "name": "月夜見海月",
+          "description": "百生 吟子"
+        },
+        {
+          "id": 10315230,
+          "rarity": 5,
+          "name": "月夜見海月",
+          "description": "日野下 花帆"
+        },
+        {
+          "id": 10415080,
+          "rarity": 5,
+          "name": "Link to the FUTURE",
+          "description": "百生 吟子"
+        },
+        {
+          "id": 10215240,
+          "rarity": 5,
+          "name": "KEY of Like！",
+          "description": "乙宗 梢"
+        },
+        {
+          "id": 10415100,
+          "rarity": 5,
+          "name": "蓮ノ空歌留多",
+          "description": "百生 吟子"
+        },
+        {
+          "id": 10415120,
+          "rarity": 5,
+          "name": "ユメワズライ",
+          "description": "百生 吟子"
+        },
+        {
+          "id": 10415150,
+          "rarity": 5,
+          "name": "37.5℃のファンタジー",
+          "description": "百生 吟子"
+        },
+        {
+          "id": 10315290,
+          "rarity": 5,
+          "name": "Her-bath-rium",
+          "description": "日野下 花帆"
+        },
+        {
+          "id": 10315300,
+          "rarity": 5,
+          "name": "アイドゥーミー！",
+          "description": "日野下 花帆"
+        },
+        {
+          "id": 10415180,
+          "rarity": 5,
+          "name": "蒼のツバメ",
+          "description": "百生 吟子"
+        },
+        {
+          "id": 10315350,
+          "rarity": 5,
+          "name": "Poupée en Lotus",
+          "description": "日野下 花帆"
+        },
+        {
+          "id": 10415220,
+          "rarity": 5,
+          "name": "Sayo-Shigure",
+          "description": "百生 吟子"
+        },
+        {
+          "id": 10315370,
+          "rarity": 5,
+          "name": "Sayo-Shigure",
+          "description": "日野下 花帆"
+        }
+      ]
+    },
+    {
+      "id": 2030703,
+      "exchange_ticket_name": "メンバーシップ【スリーズブーケ】特典 《LIMITED》SRセレクトチケット",
+      "exchange_cards": [
+        {
+          "id": 10214030,
+          "rarity": 4,
+          "name": "謳歌爛漫",
+          "description": "乙宗 梢"
+        },
+        {
+          "id": 10314030,
+          "rarity": 4,
+          "name": "謳歌爛漫",
+          "description": "日野下 花帆"
+        },
+        {
+          "id": 10214050,
+          "rarity": 4,
+          "name": "Rose Garden",
+          "description": "乙宗 梢"
+        },
+        {
+          "id": 10314040,
+          "rarity": 4,
+          "name": "チェリー♫ピクニック",
+          "description": "日野下 花帆"
+        },
+        {
+          "id": 10214060,
+          "rarity": 4,
+          "name": "アメアガリストリート",
+          "description": "乙宗 梢"
+        },
+        {
+          "id": 10314050,
+          "rarity": 4,
+          "name": "アメアガリストリート",
+          "description": "日野下 花帆"
+        },
+        {
+          "id": 10314070,
+          "rarity": 4,
+          "name": "DEEPNESS",
+          "description": "日野下 花帆"
+        },
+        {
+          "id": 10214070,
+          "rarity": 4,
+          "name": "ペンギンアイス",
+          "description": "乙宗 梢"
+        },
+        {
+          "id": 10214090,
+          "rarity": 4,
+          "name": "眩耀夜行",
+          "description": "乙宗 梢"
+        },
+        {
+          "id": 10214100,
+          "rarity": 4,
+          "name": "SPLASH!!!!",
+          "description": "乙宗 梢"
+        },
+        {
+          "id": 10214120,
+          "rarity": 4,
+          "name": "素顔のピクセル",
+          "description": "乙宗 梢"
+        },
+        {
+          "id": 10314120,
+          "rarity": 4,
+          "name": "素顔のピクセル",
+          "description": "日野下 花帆"
+        },
+        {
+          "id": 10214130,
+          "rarity": 4,
+          "name": "Trick ＆ Cute",
+          "description": "乙宗 梢"
+        },
+        {
+          "id": 10314140,
+          "rarity": 4,
+          "name": "ツバサ・ラ・リベルテ",
+          "description": "日野下 花帆"
+        },
+        {
+          "id": 10314150,
+          "rarity": 4,
+          "name": "冬のおくりもの",
+          "description": "日野下 花帆"
+        },
+        {
+          "id": 10214150,
+          "rarity": 4,
+          "name": "Link to the FUTURE",
+          "description": "乙宗 梢"
+        },
+        {
+          "id": 10214160,
+          "rarity": 4,
+          "name": "Special Thanks",
+          "description": "乙宗 梢"
+        },
+        {
+          "id": 10314170,
+          "rarity": 4,
+          "name": "ハッピー至上主義！",
+          "description": "日野下 花帆"
+        },
+        {
+          "id": 10214180,
+          "rarity": 4,
+          "name": "Pleasure Feather",
+          "description": "乙宗 梢"
+        },
+        {
+          "id": 10314180,
+          "rarity": 4,
+          "name": "桃節銘記",
+          "description": "日野下 花帆"
+        },
+        {
+          "id": 10214210,
+          "rarity": 4,
+          "name": "ハナムスビ",
+          "description": "乙宗 梢"
+        },
+        {
+          "id": 10414030,
+          "rarity": 4,
+          "name": "Her-bath-rium",
+          "description": "百生 吟子"
+        }
+      ]
+    },
+    {
+      "id": 2030704,
+      "exchange_ticket_name": "メンバーシップ【スリーズブーケ】特典 《LIMITED》URセレクトチケット",
+      "exchange_cards": [
+        {
+          "id": 10215020,
+          "rarity": 5,
+          "name": "春色ニューデイズ",
+          "description": "乙宗 梢"
+        },
+        {
+          "id": 10315020,
+          "rarity": 5,
+          "name": "春色ニューデイズ",
+          "description": "日野下 花帆"
+        },
+        {
+          "id": 10315040,
+          "rarity": 5,
+          "name": "Rose Garden",
+          "description": "日野下 花帆"
+        },
+        {
+          "id": 10215040,
+          "rarity": 5,
+          "name": "チェリー♫ピクニック",
+          "description": "乙宗 梢"
+        },
+        {
+          "id": 10215050,
+          "rarity": 5,
+          "name": "Holiday∞Holiday",
+          "description": "乙宗 梢"
+        },
+        {
+          "id": 10315050,
+          "rarity": 5,
+          "name": "Holiday∞Holiday",
+          "description": "日野下 花帆"
+        },
+        {
+          "id": 10215080,
+          "rarity": 5,
+          "name": "DEEPNESS",
+          "description": "乙宗 梢"
+        },
+        {
+          "id": 10315070,
+          "rarity": 5,
+          "name": "ペンギンアイス",
+          "description": "日野下 花帆"
+        },
+        {
+          "id": 10315080,
+          "rarity": 5,
+          "name": "眩耀夜行",
+          "description": "日野下 花帆"
+        },
+        {
+          "id": 10315090,
+          "rarity": 5,
+          "name": "SPLASH!!!!",
+          "description": "日野下 花帆"
+        },
+        {
+          "id": 10215110,
+          "rarity": 5,
+          "name": "秋色カントリーロード",
+          "description": "乙宗 梢"
+        },
+        {
+          "id": 10215120,
+          "rarity": 5,
+          "name": "奇跡の舞踏会",
+          "description": "乙宗 梢"
+        },
+        {
+          "id": 10315120,
+          "rarity": 5,
+          "name": "Trick ＆ Cute",
+          "description": "日野下 花帆"
+        },
+        {
+          "id": 10215130,
+          "rarity": 5,
+          "name": "ツバサ・ラ・リベルテ",
+          "description": "乙宗 梢"
+        },
+        {
+          "id": 10215140,
+          "rarity": 5,
+          "name": "冬のおくりもの",
+          "description": "乙宗 梢"
+        },
+        {
+          "id": 10315150,
+          "rarity": 5,
+          "name": "Link to the FUTURE",
+          "description": "日野下 花帆"
+        },
+        {
+          "id": 10315160,
+          "rarity": 5,
+          "name": "Special Thanks",
+          "description": "日野下 花帆"
+        },
+        {
+          "id": 10215170,
+          "rarity": 5,
+          "name": "桃節銘記",
+          "description": "乙宗 梢"
+        },
+        {
+          "id": 10315190,
+          "rarity": 5,
+          "name": "軌跡の舞踏会",
+          "description": "日野下 花帆"
+        },
+        {
+          "id": 10315200,
+          "rarity": 5,
+          "name": "春風ブランコ",
+          "description": "日野下 花帆"
+        },
+        {
+          "id": 10415020,
+          "rarity": 5,
+          "name": "Reflection in the mirror",
+          "description": "百生 吟子"
+        },
+        {
+          "id": 10215190,
+          "rarity": 5,
+          "name": "365 Days",
+          "description": "乙宗 梢"
+        },
+        {
+          "id": 10315210,
+          "rarity": 5,
+          "name": "H.S.C.T.☆",
+          "description": "日野下 花帆"
+        },
+        {
+          "id": 10215200,
+          "rarity": 5,
+          "name": "H.S.C.T.☆",
+          "description": "乙宗 梢"
+        },
+        {
+          "id": 10415040,
+          "rarity": 5,
+          "name": "Bloom the smile, Bloom the dream!",
+          "description": "百生 吟子"
+        },
+        {
+          "id": 10415050,
+          "rarity": 5,
+          "name": "アオクハルカ/華",
+          "description": "百生 吟子"
+        },
+        {
+          "id": 10215220,
+          "rarity": 5,
+          "name": "PASSION!!!!!!",
+          "description": "乙宗 梢"
+        },
+        {
+          "id": 10415060,
+          "rarity": 5,
+          "name": "PASSION!!!!!!",
+          "description": "百生 吟子"
+        },
+        {
+          "id": 10415090,
+          "rarity": 5,
+          "name": "ハナムスビ",
+          "description": "百生 吟子"
+        },
+        {
+          "id": 10315240,
+          "rarity": 5,
+          "name": "ハナムスビ",
+          "description": "日野下 花帆"
+        },
+        {
+          "id": 10215250,
+          "rarity": 5,
+          "name": "AURORA FLOWER",
+          "description": "乙宗 梢"
+        },
+        {
+          "id": 10315260,
+          "rarity": 5,
+          "name": "AURORA FLOWER",
+          "description": "日野下 花帆"
+        },
+        {
+          "id": 10415110,
+          "rarity": 5,
+          "name": "AURORA FLOWER",
+          "description": "百生 吟子"
+        },
+        {
+          "id": 10315270,
+          "rarity": 5,
+          "name": "ユメワズライ",
+          "description": "日野下 花帆"
+        },
+        {
+          "id": 10215260,
+          "rarity": 5,
+          "name": "ユメワズライ",
+          "description": "乙宗 梢"
+        },
+        {
+          "id": 10215270,
+          "rarity": 5,
+          "name": "いつでも、いつまでも",
+          "description": "乙宗 梢"
+        },
+        {
+          "id": 10215230,
+          "rarity": 5,
+          "name": "輪廻の銀河へ",
+          "description": "乙宗 梢"
+        },
+        {
+          "id": 10315280,
+          "rarity": 5,
+          "name": "Celebration!",
+          "description": "日野下 花帆"
+        },
+        {
+          "id": 10415140,
+          "rarity": 5,
+          "name": "Celebration!",
+          "description": "百生 吟子"
+        },
+        {
+          "id": 10315310,
+          "rarity": 5,
+          "name": "フルーツパンチ",
+          "description": "日野下 花帆"
+        },
+        {
+          "id": 10415160,
+          "rarity": 5,
+          "name": "フルーツパンチ",
+          "description": "百生 吟子"
+        },
+        {
+          "id": 10315320,
+          "rarity": 5,
+          "name": "可惜夜花火",
+          "description": "日野下 花帆"
+        },
+        {
+          "id": 10415170,
+          "rarity": 5,
+          "name": "可惜夜花火",
+          "description": "百生 吟子"
+        },
+        {
+          "id": 10415130,
+          "rarity": 5,
+          "name": "輝跡の舞踏会",
+          "description": "百生 吟子"
+        },
+        {
+          "id": 10415190,
+          "rarity": 5,
+          "name": "一生に夢が咲くように",
+          "description": "百生 吟子"
+        },
+        {
+          "id": 10415200,
+          "rarity": 5,
+          "name": "乙女詞華集",
+          "description": "百生 吟子"
+        },
+        {
+          "id": 10315340,
+          "rarity": 5,
+          "name": "乙女詞華集",
+          "description": "日野下 花帆"
+        },
+        {
+          "id": 10315360,
+          "rarity": 5,
+          "name": "雪舞う空と二秒の永遠",
+          "description": "日野下 花帆"
+        },
+        {
+          "id": 10315330,
+          "rarity": 5,
+          "name": "想造の地平から",
+          "description": "日野下 花帆"
+        },
+        {
+          "id": 10415230,
+          "rarity": 5,
+          "name": "不思議と君とライブラリー",
+          "description": "百生 吟子"
+        },
+        {
+          "id": 10315380,
+          "rarity": 5,
+          "name": "不思議と君とライブラリー",
+          "description": "日野下 花帆"
+        },
+        {
+          "id": 10315390,
+          "rarity": 5,
+          "name": "今、過去、未来の三原色",
+          "description": "日野下 花帆"
+        }
+      ]
+    }
+  ]
+}

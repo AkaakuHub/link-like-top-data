@@ -1,0 +1,19 @@
+{
+  "select_ticket_list": [
+    {
+      "exchange_ticket_name": "【DEEPNESS】URセレクトチケット（103期）",
+      "cards": [
+        {
+          "rarity": "UR",
+          "name": "DEEPNESS",
+          "description": "乙宗 梢"
+        },
+        {
+          "rarity": "UR",
+          "name": "DEEPNESS",
+          "description": "夕霧 綴理"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+	"sourceOrigin": "https://weblive.link-like-lovelive.app",
+	"capturedAt": "2026-08-22T20:14:16+09:00",
+	"kind": "official-web-live-shell",
+	"description": "公式WebLiveの映像式Fes×LIVE用ガワと、archive.jsonから列挙した398件の候補URLに対する認証前共通routeを、共通HTMLテンプレートと可変値へ重複排除して保存した記録。公開GETだけではlive IDの開催実体を確認できず、稼働中の映像配信データと認証後のAPI応答も含まない。",
+	"pages": [
+		{
+			"url": "/",
+			"status": 200,
+			"contentType": "text/html; charset=utf-8",
+			"file": "index.html",
+			"size": 11844,
+			"sha256": "df5bcc06ab13a07dd1fb5a7e591f4b663e737c45b7551730f1c306e01c70c611"
+		},
+		{
+			"url": "/live/",
+			"status": 308,
+			"location": "/live",
+			"contentType": "text/html",
+			"size": 5
+		},
+		{
+			"url": "/live",
+			"status": 404,
+			"contentType": "text/html; charset=utf-8",
+			"file": "live/index.html",
+			"size": 12929,
+			"sha256": "24ef5dbb874721f502eb1da66eace617490b168d6f6afacb4cf2dbb7aeb6c7a4"
+		}
+	],
+	"dynamicPages": [
+		{
+			"url": "/live/[id]",
+			"source": "link-like-api-server/master-data/tools/data/archive.json",
+			"count": 398,
+			"status": 200,
+			"contentType": "text/html; charset=utf-8",
+			"authState": "login-form",
+			"template": "live/template.html",
+			"metadata": "live/manifest.json",
+			"placeholder": "__LIVE_ID__",
+			"normalizedSize": 12253,
+			"normalizedSha256": "6beb3b8ac198e9ec6682e51c16f83cfb297093ce4fde3eab316a27f9e1632d2d",
+			"eventExistence": "not-validated-by-public-get",
+			"routeValidation": {
+				"archiveCandidateCount": 398,
+				"arbitraryUuidStatus": 200,
+				"arbitraryStringStatus": 200,
+				"sameNormalizedSha256": "2af257aaabf6d6e314659049c52fe40a10ef03d3dd834353cb06eccf5c5d8e01"
+			}
+		}
+	],
+	"dynamicAssets": {
+		"sharedChunks": [
+			{
+				"url": "/_next/static/chunks/94730671-d3fcf4d5c3786d29.js",
+				"file": "_next/static/chunks/94730671-d3fcf4d5c3786d29.js",
+				"status": 200,
+				"contentType": "application/javascript; charset=UTF-8",
+				"size": 5473,
+				"sha256": "0c0122fe1cafaca0ff82c86702d3d3e55618f4740d34ddfa633bb685398b886c"
+			},
+			{
+				"url": "/_next/static/chunks/a4634e51-f314da80b52ca3a3.js",
+				"file": "_next/static/chunks/a4634e51-f314da80b52ca3a3.js",
+				"status": 200,
+				"contentType": "application/javascript; charset=UTF-8",
+				"size": 391330,
+				"sha256": "faeed128c26ec07867f0d136ec6e61ab7ec34692775a24fba3022d8acedffed1"
+			},
+			{
+				"url": "/_next/static/chunks/239-25b03fbdab4c34a0.js",
+				"file": "_next/static/chunks/239-25b03fbdab4c34a0.js",
+				"status": 200,
+				"contentType": "application/javascript; charset=UTF-8",
+				"size": 13339,
+				"sha256": "67cc6283db8fba98fd6d35548ebb170ac808ad921165642001cb2a21977a9aaa"
+			}
+		],
+		"routeChunk": {
+			"url": "/_next/static/chunks/app/live/%5Bid%5D/page-17c73cd38f24c2e8.js",
+			"file": "_next/static/chunks/app/live/%5Bid%5D/page-17c73cd38f24c2e8.js",
+			"status": 200,
+			"contentType": "application/javascript; charset=UTF-8",
+			"size": 66277,
+			"sha256": "53c4eabb5202b3f33af635ae7f5ffc144d15b27a64451ce5a58f189ec1433c14"
+		},
+		"workerChunk": {
+			"url": "/_next/static/chunks/676.a0f9a980485ec562.js",
+			"file": "_next/static/chunks/676.a0f9a980485ec562.js",
+			"status": 200,
+			"contentType": "application/javascript; charset=UTF-8",
+			"size": 154,
+			"sha256": "b50a59a03b60011646dedc89e5d584639d9996e945e2134d42bfb51e0674d4a8"
+		},
+		"routeStylesheet": {
+			"url": "/_next/static/css/e6eb61160047a782.css",
+			"file": "_next/static/css/e6eb61160047a782.css",
+			"status": 200,
+			"contentType": "text/css; charset=UTF-8",
+			"size": 261,
+			"sha256": "359ee29ce57675f72263ad8db667cefc85971f12bc1404af1265ae887bdff9c7"
+		},
+		"appStoreQr": [
+			{
+				"url": "/_next/static/media/app_store.bb987db3.png",
+				"file": "_next/static/media/app_store.bb987db3.png",
+				"status": 200,
+				"contentType": "image/png",
+				"size": 445,
+				"sha256": "ed0ac550229c40c0afcfcaa4061ef9e2eeb74984f2430d4cefb0416bc6edd515"
+			},
+			{
+				"url": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fapp_store.bb987db3.png&w=256&q=75",
+				"file": "_next/image/app-store-w256-q75.png",
+				"status": 200,
+				"contentType": "image/png",
+				"size": 831,
+				"sha256": "6c21fa0a26e602411e9e1fc3d7cfbbaa945bff6f85f95cf95a5ffad68abe4b0b"
+			},
+			{
+				"url": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fapp_store.bb987db3.png&w=640&q=75",
+				"file": "_next/image/app-store-w640-q75.png",
+				"status": 200,
+				"contentType": "image/png",
+				"size": 831,
+				"sha256": "6c21fa0a26e602411e9e1fc3d7cfbbaa945bff6f85f95cf95a5ffad68abe4b0b"
+			}
+		],
+		"emoji": {
+			"directory": "_next/static/media",
+			"pattern": "emoji_sc_*.png",
+			"count": 95,
+			"bytes": 289508
+		}
+	},
+	"webliveIdFile": {
+		"file": "../api-data/singleton/weblive-id.json",
+		"sha256": "0b0d4b54b18dabca55e471e4947109460b6b6c6c51021519880d183050925451"
+	},
+	"assets": [
+		{
+			"url": "/_next/static/css/d9a5e72db0abc87c.css",
+			"file": "_next/static/css/d9a5e72db0abc87c.css",
+			"status": 200,
+			"contentType": "text/css; charset=UTF-8",
+			"size": 1207,
+			"sha256": "3c63b0a8f07d889acb947f7a83f725c39e967880e822860946feed78e291a524"
+		},
+		{
+			"url": "/_next/static/css/4fa03cf8f7806703.css",
+			"file": "_next/static/css/4fa03cf8f7806703.css",
+			"status": 200,
+			"contentType": "text/css; charset=UTF-8",
+			"size": 188901,
+			"sha256": "3f02b0151ea61d347589805cdf5492dcad248c198cabc73a9c62eb105bc0c06f"
+		},
+		{
+			"url": "/_next/static/css/fc19bc4c210d9ea2.css",
+			"file": "_next/static/css/fc19bc4c210d9ea2.css",
+			"status": 200,
+			"contentType": "text/css; charset=UTF-8",
+			"size": 11981,
+			"sha256": "bbc8026928d8d09b0ac5e69df6e9561a0bd50476e43ff8b3585c03eeb5ceb341"
+		},
+		{
+			"url": "/_next/static/chunks/webpack-7dd16c9a614d7ea2.js",
+			"file": "_next/static/chunks/webpack-7dd16c9a614d7ea2.js",
+			"status": 200,
+			"contentType": "application/javascript; charset=UTF-8",
+			"size": 3506,
+			"sha256": "d3d4b19f2037d23a17ca3bc26f24256fa3d506e8e25c1359e66c0f4ad42fb655"
+		},
+		{
+			"url": "/_next/static/chunks/4bd1b696-38d8ae644ca6b948.js",
+			"file": "_next/static/chunks/4bd1b696-38d8ae644ca6b948.js",
+			"status": 200,
+			"contentType": "application/javascript; charset=UTF-8",
+			"size": 169075,
+			"sha256": "9344882cc32744ac5bd8d497affb942ed73bf685645d281526ecb599007bbcee"
+		},
+		{
+			"url": "/_next/static/chunks/684-8e901ac31e1752e6.js",
+			"file": "_next/static/chunks/684-8e901ac31e1752e6.js",
+			"status": 200,
+			"contentType": "application/javascript; charset=UTF-8",
+			"size": 172594,
+			"sha256": "02c0d4c82bd6c8e29589c28c4c8a550585d98e0ff013470eb0ef56b2739a5c53"
+		},
+		{
+			"url": "/_next/static/chunks/main-app-86201a5c7b6d811b.js",
+			"file": "_next/static/chunks/main-app-86201a5c7b6d811b.js",
+			"status": 200,
+			"contentType": "application/javascript; charset=UTF-8",
+			"size": 504,
+			"sha256": "054e51d316c6d52851e57e3eefa98805472a89d7bacddba616b30c6308b035d8"
+		},
+		{
+			"url": "/_next/static/chunks/63-4d6a11e143c8ae4b.js",
+			"file": "_next/static/chunks/63-4d6a11e143c8ae4b.js",
+			"status": 200,
+			"contentType": "application/javascript; charset=UTF-8",
+			"size": 14447,
+			"sha256": "70ca159c73b0480dd903bd25476b810b16bc8aee265822b55d2ee7699da84426"
+		},
+		{
+			"url": "/_next/static/chunks/app/page-0891ec051fc39d38.js",
+			"file": "_next/static/chunks/app/page-0891ec051fc39d38.js",
+			"status": 200,
+			"contentType": "application/javascript; charset=UTF-8",
+			"size": 733,
+			"sha256": "af292b223265844c0252a434167eaded94a5ae8d5e2d14a76d62c89a2baecf4d"
+		},
+		{
+			"url": "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+			"file": "_next/static/chunks/polyfills-42372ed130431b0a.js",
+			"status": 200,
+			"contentType": "application/javascript; charset=UTF-8",
+			"size": 112594,
+			"sha256": "0973c1d64c88adc8e3c950410cb58b288f72118d5965b78049438deb8f2f9683"
+		},
+		{
+			"url": "/_next/static/media/93f479601ee12b01-s.p.woff2",
+			"file": "_next/static/media/93f479601ee12b01-s.p.woff2",
+			"status": 200,
+			"contentType": "font/woff2",
+			"size": 31288,
+			"sha256": "b7ac144b394cbd81052d6397ec0c33397977b1d7e9bc095e744e652a378c6fb3"
+		},
+		{
+			"url": "/_next/static/media/help-image.f9d5618d.png",
+			"file": "_next/static/media/help-image.f9d5618d.png",
+			"status": 200,
+			"contentType": "image/png",
+			"size": 755736,
+			"sha256": "ba107d62ee5e53a91dffa991c1a80bf7140666ac9277af3ee54bbefd6d60110f"
+		},
+		{
+			"url": "/icon.png?d48f53977ef097fb",
+			"file": "icon.png",
+			"status": 200,
+			"contentType": "image/png",
+			"size": 22665,
+			"sha256": "c3cedd1eaa0b186c2b7d93b56af0d641a4ea81aec1155d41fe7471762550a13b"
+		},
+		{
+			"url": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fhelp-image.f9d5618d.png&w=1920&q=75",
+			"file": "_next/image/help-image-w1920-q75.png",
+			"status": 200,
+			"contentType": "image/png",
+			"size": 245651,
+			"sha256": "999216c4f142467480594451a6767b2323750a9fb3227a5cf3ae915e60aa9ebd"
+		},
+		{
+			"url": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fhelp-image.f9d5618d.png&w=3840&q=75",
+			"file": "_next/image/help-image-w3840-q75.png",
+			"status": 200,
+			"contentType": "image/png",
+			"size": 245651,
+			"sha256": "999216c4f142467480594451a6767b2323750a9fb3227a5cf3ae915e60aa9ebd"
+		},
+		{
+			"url": "/_next/static/vHwZxLB_akoap-9y_wKP4/_buildManifest.js",
+			"file": "_next/static/vHwZxLB_akoap-9y_wKP4/_buildManifest.js",
+			"status": 200,
+			"contentType": "application/javascript; charset=UTF-8",
+			"size": 663,
+			"sha256": "d38910995a5bde6237d62962ed9d8d4c2726edf0749ec0a73f74e205336452f5"
+		},
+		{
+			"url": "/_next/static/vHwZxLB_akoap-9y_wKP4/_ssgManifest.js",
+			"file": "_next/static/vHwZxLB_akoap-9y_wKP4/_ssgManifest.js",
+			"status": 200,
+			"contentType": "application/javascript; charset=UTF-8",
+			"size": 80,
+			"sha256": "678f6ce2cb80b1fe72fc67e7412be6e2ab6ada083111b64f7c40d35e3cba5e00"
+		},
+		{
+			"url": "/_next/static/chunks/pages/_error-cc3f077a18ea1793.js",
+			"file": "_next/static/chunks/pages/_error-cc3f077a18ea1793.js",
+			"status": 200,
+			"contentType": "application/javascript; charset=UTF-8",
+			"size": 232,
+			"sha256": "0ce82c72cd58b795e7234d4d54becd129445f94dcce3d996aee603fe06f3c8d3"
+		}
+	],
+	"externalReferences": [
+		"https://app.adjust.com/rqa8ref"
+	]
+}

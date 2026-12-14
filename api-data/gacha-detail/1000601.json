@@ -1,0 +1,528 @@
+{
+  "title": "Welcome ”Cerise Bouquet” COLLECTION",
+  "giftless": true,
+  "paidlimited": true,
+  "notice": "{\"mainTitle\":\"Welcome ”Cerise Bouquet” COLLECTIONに関する諸注意\",\"mainMessages\":[\"・本ガチャはログインから168時間限定で1回のみ引くことができます。\",\"・本ガチャは有償SIsCaだけで引くことができ、カードは”Cerise Bouquet”メンバーのみ排出されます。\",\"・本ガチャの10枚目がUR確定となります。\",\"・本ガチャでは「引き換えPt.」を獲得できません。\",\"・本ガチャでは「ギフトボーナス」は付与されません。\"],\"noteTitle\":\"諸注意\",\"noteMessages\":[\"・期間および内容は予告なく変更される場合があります。\",\"・表示されている提供割合は、\",\"　表示上小数点第3位以下を切り捨てしているため、\",\"　すべてを合算しても100%にならない場合があります。\",\"・ガチャは1回ごとに提供割合に基づいて抽選を行います。\",\"　そのため、提供割合1%のカードが100回中1回必ず獲得できるわけではありません。\",\"・ガチャで出現するカードの提供割合は、カードによって異なります。\",\"・本ガチャで既に所持しているカードが排出された場合、\",\"　そのカードは自動的に「ペタルコイン」と「同カードの解放Pt.」に変換されます。\",\"　このため同じカードは複数所持することができません。\",\"・通信状況やガチャを引くタイミングによっては、\",\"　表示が乱れたりエラーとなったりする場合がありますが、\",\"　SIsCaが消費されていればカードの獲得は正常に完了しています。\"],\"guaranteeMessages\":[\"本ガチャでは獲得できません。\"],\"limitBreakMessages\":[\"本ガチャで既に所持しているカードが排出された場合、\",\"そのカードは 自動的に「解放Pt.」 と「ペタルコイン」 に変換されます。\",\"それぞれ、所持数上限に達している場合には獲得できません。\",\"※カードごとの解放 Pt.の所持数上限: 9,999\",\"※ペタルコインの所持数上限:999,999,999\"],\"giftBonusMessages\":[\"本ガチャでは付与されません。\"]}",
+  "rates": [
+    {
+      "min": 1,
+      "max": 9,
+      "rarities": [
+        {
+          "name": "UR",
+          "odds": 600000
+        },
+        {
+          "name": "SR",
+          "odds": 1800000
+        },
+        {
+          "name": "R",
+          "odds": 7600000
+        }
+      ],
+      "cards": [
+        {
+          "rarity": "UR",
+          "name": "Dream Believers",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 37500,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "Dream Believers",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 37500,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "Reflection in the mirror",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 37500,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "薫風の調べ",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 37500,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "フォーチュンムービー",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 37500,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "フォーチュンムービー",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 37500,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "はじける☆メロンソーダ",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 37500,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "ゆのくにガールズ！",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 37500,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "コットン=ユートピア",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 37500,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "蓮ノ空歌留多",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 37500,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "Dream Believers",
+          "description": "百生 吟子",
+          "pickup": false,
+          "limited": null,
+          "odds": 37500,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "青嵐の鯉流し",
+          "description": "百生 吟子",
+          "pickup": false,
+          "limited": null,
+          "odds": 37500,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "アオクハルカ",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 37500,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "アオクハルカ",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 37500,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "月夜見海月",
+          "description": "百生 吟子",
+          "pickup": false,
+          "limited": null,
+          "odds": 37500,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "月夜見海月",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 37500,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "水彩世界",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 150000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "Grace Phrase",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 150000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "Reflection in the mirror",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 150000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "水彩世界",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 150000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "薫風の調べ",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 150000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "朝顔令嬢",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 150000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "朝顔令嬢",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 150000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "はじける☆オレンジソーダ",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 150000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "宇宙演舞☆うさぴょん",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 150000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "迎春 -食-",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 150000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "アオクハルカ",
+          "description": "百生 吟子",
+          "pickup": false,
+          "limited": null,
+          "odds": 150000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "月夜見海月",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 150000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "オーロラスカイ",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 760000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "オーロラスカイ",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 760000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "華紺青",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 760000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "華紺青",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 760000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "レインボーシフォン",
+          "description": "百生 吟子",
+          "pickup": false,
+          "limited": null,
+          "odds": 760000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "レインボーシフォン",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 760000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "レインボーシフォン",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 760000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "室咲格子",
+          "description": "百生 吟子",
+          "pickup": false,
+          "limited": null,
+          "odds": 760000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "室咲格子",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 760000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "室咲格子",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 760000,
+          "IsParallel": false
+        }
+      ],
+      "items": []
+    },
+    {
+      "min": 10,
+      "max": 10,
+      "rarities": [
+        {
+          "name": "UR",
+          "odds": 10000000
+        }
+      ],
+      "cards": [
+        {
+          "rarity": "UR",
+          "name": "Dream Believers",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 625000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "Dream Believers",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 625000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "Reflection in the mirror",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 625000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "薫風の調べ",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 625000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "フォーチュンムービー",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 625000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "フォーチュンムービー",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 625000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "はじける☆メロンソーダ",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 625000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "ゆのくにガールズ！",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 625000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "コットン=ユートピア",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 625000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "蓮ノ空歌留多",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 625000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "Dream Believers",
+          "description": "百生 吟子",
+          "pickup": false,
+          "limited": null,
+          "odds": 625000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "青嵐の鯉流し",
+          "description": "百生 吟子",
+          "pickup": false,
+          "limited": null,
+          "odds": 625000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "アオクハルカ",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 625000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "アオクハルカ",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 625000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "月夜見海月",
+          "description": "百生 吟子",
+          "pickup": false,
+          "limited": null,
+          "odds": 625000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "月夜見海月",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 625000,
+          "IsParallel": false
+        }
+      ],
+      "items": []
+    }
+  ]
+}

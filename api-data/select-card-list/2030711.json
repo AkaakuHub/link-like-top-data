@@ -1,0 +1,59 @@
+{
+  "select_ticket_list": [
+    {
+      "exchange_ticket_name": "メンバーシップ【みらくらぱーく！】特典 《LIMITED》SRセレクトチケット",
+      "cards": [
+        {
+          "rarity": "SR",
+          "name": "にゅーかまー！",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "rarity": "SR",
+          "name": "Trick ＆ Cute",
+          "description": "藤島 慈"
+        },
+        {
+          "rarity": "SR",
+          "name": "喫茶ハスノソラ",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "rarity": "SR",
+          "name": "冬のおくりもの",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "rarity": "SR",
+          "name": "Secret Christmas",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "rarity": "SR",
+          "name": "Link to the FUTURE",
+          "description": "藤島 慈"
+        },
+        {
+          "rarity": "SR",
+          "name": "抱きしめる花びら",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "rarity": "SR",
+          "name": "Bloom the smile, Bloom the dream!",
+          "description": "安養寺 姫芽"
+        },
+        {
+          "rarity": "SR",
+          "name": "全方位キュン♡",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "rarity": "SR",
+          "name": "拝啓、未来の君へ",
+          "description": "大沢 瑠璃乃"
+        }
+      ]
+    }
+  ]
+}

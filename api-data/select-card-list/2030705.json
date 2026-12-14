@@ -1,0 +1,134 @@
+{
+  "select_ticket_list": [
+    {
+      "exchange_ticket_name": "メンバーシップ【DOLLCHESTRA】特典 SRセレクトチケット（通常/GP PRIZEのみ）",
+      "cards": [
+        {
+          "rarity": "SR",
+          "name": "Vivid Phrase",
+          "description": "夕霧綴理"
+        },
+        {
+          "rarity": "SR",
+          "name": "AWOKE",
+          "description": "夕霧綴理"
+        },
+        {
+          "rarity": "SR",
+          "name": "AWOKE",
+          "description": "村野さやか"
+        },
+        {
+          "rarity": "SR",
+          "name": "Sparkly Spot",
+          "description": "夕霧綴理"
+        },
+        {
+          "rarity": "SR",
+          "name": "Sparkly Spot",
+          "description": "村野さやか"
+        },
+        {
+          "rarity": "SR",
+          "name": "薫風の調べ",
+          "description": "夕霧綴理"
+        },
+        {
+          "rarity": "SR",
+          "name": "Rose Garden",
+          "description": "夕霧綴理"
+        },
+        {
+          "rarity": "SR",
+          "name": "雨と紫陽花に唄へば",
+          "description": "夕霧 綴理"
+        },
+        {
+          "rarity": "SR",
+          "name": "金魚◎花火",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "SR",
+          "name": "はじける☆ブルーソーダ",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "SR",
+          "name": "Take It Over",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "SR",
+          "name": "Trick ＆ Cute",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "SR",
+          "name": "コットン=ユートピア",
+          "description": "夕霧 綴理"
+        },
+        {
+          "rarity": "SR",
+          "name": "迎春 -舞-",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "SR",
+          "name": "Link to the FUTURE",
+          "description": "夕霧 綴理"
+        },
+        {
+          "rarity": "SR",
+          "name": "節分 -妖-",
+          "description": "夕霧 綴理"
+        },
+        {
+          "rarity": "SR",
+          "name": "Pleasure Feather",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "SR",
+          "name": "青嵐の鯉流し",
+          "description": "徒町 小鈴"
+        },
+        {
+          "rarity": "SR",
+          "name": "PASSION!!!!!!",
+          "description": "夕霧 綴理"
+        },
+        {
+          "rarity": "SR",
+          "name": "魔法少女リズミックハート",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "SR",
+          "name": "魔法少女リズミックハート２",
+          "description": "徒町 小鈴"
+        },
+        {
+          "rarity": "SR",
+          "name": "COMPASS",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "SR",
+          "name": "ブルウモーメント",
+          "description": "徒町 小鈴"
+        },
+        {
+          "rarity": "SR",
+          "name": "四蓮琴之虎",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "SR",
+          "name": "diamondz",
+          "description": "徒町 小鈴"
+        }
+      ]
+    }
+  ]
+}

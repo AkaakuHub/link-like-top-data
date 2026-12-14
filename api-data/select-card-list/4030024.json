@@ -1,0 +1,64 @@
+{
+  "select_ticket_list": [
+    {
+      "exchange_ticket_name": "メンバーシップ【Edel Note】特典 《LIMITED》URセレクトチケット",
+      "cards": [
+        {
+          "rarity": "UR",
+          "name": "Retrofuture",
+          "description": "桂城 泉"
+        },
+        {
+          "rarity": "UR",
+          "name": "Retrofuture",
+          "description": "セラス 柳田 リリエンフェルト"
+        },
+        {
+          "rarity": "UR",
+          "name": "十六夜セレーネ",
+          "description": "セラス 柳田 リリエンフェルト"
+        },
+        {
+          "rarity": "UR",
+          "name": "フュージョンクラスト",
+          "description": "桂城 泉"
+        },
+        {
+          "rarity": "UR",
+          "name": "フュージョンクラスト",
+          "description": "セラス 柳田 リリエンフェルト"
+        },
+        {
+          "rarity": "UR",
+          "name": "シアター生き様",
+          "description": "桂城 泉"
+        },
+        {
+          "rarity": "UR",
+          "name": "シアター生き様",
+          "description": "セラス 柳田 リリエンフェルト"
+        },
+        {
+          "rarity": "UR",
+          "name": "令嬢モブ！",
+          "description": "桂城 泉"
+        },
+        {
+          "rarity": "UR",
+          "name": "令嬢モブ！",
+          "description": "セラス 柳田 リリエンフェルト"
+        },
+        {
+          "rarity": "UR",
+          "name": "EdelinieN",
+          "description": "桂城 泉"
+        },
+        {
+          "rarity": "UR",
+          "name": "EdelinieN",
+          "description": "セラス 柳田 リリエンフェルト"
+        }
+      ]
+    }
+  ]
+}

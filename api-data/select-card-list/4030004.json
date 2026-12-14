@@ -1,0 +1,64 @@
+{
+  "select_ticket_list": [
+    {
+      "exchange_ticket_name": "【みらくらぱーく！】SRセレクトチケット（103期通常のみ）",
+      "cards": [
+        {
+          "rarity": "SR",
+          "name": "R's One Day",
+          "description": "大沢瑠璃乃"
+        },
+        {
+          "rarity": "SR",
+          "name": "M's One Day",
+          "description": "藤島慈"
+        },
+        {
+          "rarity": "SR",
+          "name": "@いっつぁどりーみんわーるど！",
+          "description": "大沢瑠璃乃"
+        },
+        {
+          "rarity": "SR",
+          "name": "@いっつぁどりーみんわーるど！",
+          "description": "藤島慈"
+        },
+        {
+          "rarity": "SR",
+          "name": "世界中を夢中に",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "rarity": "SR",
+          "name": "世界中を夢中に",
+          "description": "藤島 慈"
+        },
+        {
+          "rarity": "SR",
+          "name": "ゆのくにガールズ！",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "rarity": "SR",
+          "name": "ゆのくにガールズ！",
+          "description": "藤島 慈"
+        },
+        {
+          "rarity": "SR",
+          "name": "宇宙演舞☆うさぴょん",
+          "description": "藤島 慈"
+        },
+        {
+          "rarity": "SR",
+          "name": "コットン=ユートピア",
+          "description": "藤島 慈"
+        },
+        {
+          "rarity": "SR",
+          "name": "節分 -艶-",
+          "description": "藤島 慈"
+        }
+      ]
+    }
+  ]
+}

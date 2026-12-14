@@ -1,0 +1,19 @@
+{
+  "select_ticket_list": [
+    {
+      "exchange_ticket_name": "メンバーシップ【Edel Note】特典 《LIMITED》SRセレクトチケット",
+      "cards": [
+        {
+          "rarity": "SR",
+          "name": "Her-bath-rium",
+          "description": "セラス 柳田 リリエンフェルト"
+        },
+        {
+          "rarity": "SR",
+          "name": "十六夜セレーネ",
+          "description": "桂城 泉"
+        }
+      ]
+    }
+  ]
+}

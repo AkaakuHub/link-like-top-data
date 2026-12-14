@@ -1,0 +1,1 @@
+(()=>{"use strict";self.addEventListener("message",e=>{"interval"===e.data.type&&setInterval(()=>{self.postMessage({type:"interval"})},1e3)})})(),_N_E={};

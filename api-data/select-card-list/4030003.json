@@ -1,0 +1,59 @@
+{
+  "select_ticket_list": [
+    {
+      "exchange_ticket_name": "【DOLLCHESTRA】SRセレクトチケット（103期通常のみ）",
+      "cards": [
+        {
+          "rarity": "SR",
+          "name": "AWOKE",
+          "description": "村野さやか"
+        },
+        {
+          "rarity": "SR",
+          "name": "Vivid Phrase",
+          "description": "夕霧綴理"
+        },
+        {
+          "rarity": "SR",
+          "name": "Sparkly Spot",
+          "description": "村野さやか"
+        },
+        {
+          "rarity": "SR",
+          "name": "AWOKE",
+          "description": "夕霧綴理"
+        },
+        {
+          "rarity": "SR",
+          "name": "Sparkly Spot",
+          "description": "夕霧綴理"
+        },
+        {
+          "rarity": "SR",
+          "name": "薫風の調べ",
+          "description": "夕霧綴理"
+        },
+        {
+          "rarity": "SR",
+          "name": "はじける☆ブルーソーダ",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "SR",
+          "name": "コットン=ユートピア",
+          "description": "夕霧 綴理"
+        },
+        {
+          "rarity": "SR",
+          "name": "迎春 -舞-",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "SR",
+          "name": "節分 -妖-",
+          "description": "夕霧 綴理"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,734 @@
+{
+  "name": "メンバーシップ【みらくらぱーく！】",
+  "description": "みらくらぱーく！のメンバーシップです。",
+  "start_time": "2023-10-01T01:00:00Z",
+  "end_time": "2026-04-06T02:59:59Z",
+  "select_ticket_serieses": [
+    {
+      "id": 2030709,
+      "exchange_ticket_name": "メンバーシップ【みらくらぱーく！】特典 SRセレクトチケット（通常/GP PRIZEのみ）",
+      "exchange_cards": [
+        {
+          "id": 10234010,
+          "rarity": 4,
+          "name": "M's One Day",
+          "description": "藤島 慈"
+        },
+        {
+          "id": 10234020,
+          "rarity": 4,
+          "name": "@いっつぁどりーみんわーるど！",
+          "description": "藤島 慈"
+        },
+        {
+          "id": 10334010,
+          "rarity": 4,
+          "name": "R's One Day",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "id": 10334020,
+          "rarity": 4,
+          "name": "@いっつぁどりーみんわーるど！",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "id": 10234030,
+          "rarity": 4,
+          "name": "世界中を夢中に",
+          "description": "藤島 慈"
+        },
+        {
+          "id": 10334040,
+          "rarity": 4,
+          "name": "世界中を夢中に",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "id": 10234040,
+          "rarity": 4,
+          "name": "yours ever",
+          "description": "藤島 慈"
+        },
+        {
+          "id": 10234050,
+          "rarity": 4,
+          "name": "ゆのくにガールズ！",
+          "description": "藤島 慈"
+        },
+        {
+          "id": 10334050,
+          "rarity": 4,
+          "name": "ゆのくにガールズ！",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "id": 10334060,
+          "rarity": 4,
+          "name": "Au Bord du Lac",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "id": 10234060,
+          "rarity": 4,
+          "name": "宇宙演舞☆うさぴょん",
+          "description": "藤島 慈"
+        },
+        {
+          "id": 10234080,
+          "rarity": 4,
+          "name": "コットン=ユートピア",
+          "description": "藤島 慈"
+        },
+        {
+          "id": 10334080,
+          "rarity": 4,
+          "name": "ツバサ・ラ・リベルテ",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "id": 10234090,
+          "rarity": 4,
+          "name": "プチパティシエール",
+          "description": "藤島 慈"
+        },
+        {
+          "id": 10234120,
+          "rarity": 4,
+          "name": "節分 -艶-",
+          "description": "藤島 慈"
+        },
+        {
+          "id": 10334110,
+          "rarity": 4,
+          "name": "迎春 -楽-",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "id": 10234110,
+          "rarity": 4,
+          "name": "ミルク",
+          "description": "藤島 慈"
+        },
+        {
+          "id": 10334130,
+          "rarity": 4,
+          "name": "春風ブランコ",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "id": 10234130,
+          "rarity": 4,
+          "name": "H.S.C.T.☆",
+          "description": "藤島 慈"
+        },
+        {
+          "id": 10434020,
+          "rarity": 4,
+          "name": "ジョーショーキリュー",
+          "description": "安養寺 姫芽"
+        },
+        {
+          "id": 10234140,
+          "rarity": 4,
+          "name": "AURORA FLOWER",
+          "description": "藤島 慈"
+        },
+        {
+          "id": 10434030,
+          "rarity": 4,
+          "name": "AURORA FLOWER",
+          "description": "安養寺 姫芽"
+        },
+        {
+          "id": 10334150,
+          "rarity": 4,
+          "name": "Her-bath-rium",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "id": 10434040,
+          "rarity": 4,
+          "name": "蒼のツバメ",
+          "description": "安養寺 姫芽"
+        },
+        {
+          "id": 10334160,
+          "rarity": 4,
+          "name": "蒼のツバメ",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "id": 10434050,
+          "rarity": 4,
+          "name": "Poupée en Lotus",
+          "description": "安養寺 姫芽"
+        },
+        {
+          "id": 10434060,
+          "rarity": 4,
+          "name": "ハートにQ",
+          "description": "安養寺 姫芽"
+        }
+      ]
+    },
+    {
+      "id": 2030710,
+      "exchange_ticket_name": "メンバーシップ【みらくらぱーく！】特典 URセレクトチケット（通常/GP PRIZEのみ）",
+      "exchange_cards": [
+        {
+          "id": 10235010,
+          "rarity": 5,
+          "name": "Dream Believers",
+          "description": "藤島 慈"
+        },
+        {
+          "id": 10335010,
+          "rarity": 5,
+          "name": "Dream Believers",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "id": 10335030,
+          "rarity": 5,
+          "name": "yours ever",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "id": 10235050,
+          "rarity": 5,
+          "name": "Au Bord du Lac",
+          "description": "藤島 慈"
+        },
+        {
+          "id": 10335050,
+          "rarity": 5,
+          "name": "宇宙警察★うさぴょん",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "id": 10335070,
+          "rarity": 5,
+          "name": "コットン=ユートピア",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "id": 10235070,
+          "rarity": 5,
+          "name": "ツバサ・ラ・リベルテ",
+          "description": "藤島 慈"
+        },
+        {
+          "id": 10335080,
+          "rarity": 5,
+          "name": "プチパティシエール",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "id": 10335100,
+          "rarity": 5,
+          "name": "ハクチューアラモード",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "id": 10235110,
+          "rarity": 5,
+          "name": "ハクチューアラモード",
+          "description": "藤島 慈"
+        },
+        {
+          "id": 10335120,
+          "rarity": 5,
+          "name": "蓮ノ空歌留多",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "id": 10235100,
+          "rarity": 5,
+          "name": "蓮ノ空歌留多",
+          "description": "藤島 慈"
+        },
+        {
+          "id": 10335110,
+          "rarity": 5,
+          "name": "ミルク",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "id": 10435010,
+          "rarity": 5,
+          "name": "Dream Believers",
+          "description": "安養寺 姫芽"
+        },
+        {
+          "id": 10235130,
+          "rarity": 5,
+          "name": "おしえて♡ティーチャー",
+          "description": "藤島 慈"
+        },
+        {
+          "id": 10435030,
+          "rarity": 5,
+          "name": "青嵐の鯉流し",
+          "description": "安養寺 姫芽"
+        },
+        {
+          "id": 10335150,
+          "rarity": 5,
+          "name": "みらくりえーしょん",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "id": 10435040,
+          "rarity": 5,
+          "name": "みらくりえーしょん",
+          "description": "安養寺 姫芽"
+        },
+        {
+          "id": 10235160,
+          "rarity": 5,
+          "name": "みらくりえーしょん",
+          "description": "藤島 慈"
+        },
+        {
+          "id": 10435050,
+          "rarity": 5,
+          "name": "みらくりえーしょん/雅",
+          "description": "安養寺 姫芽"
+        },
+        {
+          "id": 10435070,
+          "rarity": 5,
+          "name": "ファンファーレ！！！",
+          "description": "安養寺 姫芽"
+        },
+        {
+          "id": 10235190,
+          "rarity": 5,
+          "name": "ファンファーレ！！！",
+          "description": "藤島 慈"
+        },
+        {
+          "id": 10335190,
+          "rarity": 5,
+          "name": "紅葉乃舞姫",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "id": 10335180,
+          "rarity": 5,
+          "name": "ファンファーレ！！！",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "id": 10335210,
+          "rarity": 5,
+          "name": "聖夜譚",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "id": 10435100,
+          "rarity": 5,
+          "name": "蓮ノ空歌留多",
+          "description": "安養寺 姫芽"
+        },
+        {
+          "id": 10335290,
+          "rarity": 5,
+          "name": "バイタルサイン",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "id": 10435180,
+          "rarity": 5,
+          "name": "バイタルサイン",
+          "description": "安養寺 姫芽"
+        },
+        {
+          "id": 10435190,
+          "rarity": 5,
+          "name": "はじまりの羽音",
+          "description": "安養寺 姫芽"
+        },
+        {
+          "id": 10335300,
+          "rarity": 5,
+          "name": "Poupée en Lotus",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "id": 10335320,
+          "rarity": 5,
+          "name": "雪舞う空と二秒の永遠",
+          "description": "大沢 瑠璃乃"
+        }
+      ]
+    },
+    {
+      "id": 2030711,
+      "exchange_ticket_name": "メンバーシップ【みらくらぱーく！】特典 《LIMITED》SRセレクトチケット",
+      "exchange_cards": [
+        {
+          "id": 10334030,
+          "rarity": 4,
+          "name": "にゅーかまー！",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "id": 10234070,
+          "rarity": 4,
+          "name": "Trick ＆ Cute",
+          "description": "藤島 慈"
+        },
+        {
+          "id": 10334070,
+          "rarity": 4,
+          "name": "喫茶ハスノソラ",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "id": 10334090,
+          "rarity": 4,
+          "name": "冬のおくりもの",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "id": 10334100,
+          "rarity": 4,
+          "name": "Secret Christmas",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "id": 10234100,
+          "rarity": 4,
+          "name": "Link to the FUTURE",
+          "description": "藤島 慈"
+        },
+        {
+          "id": 10334120,
+          "rarity": 4,
+          "name": "抱きしめる花びら",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "id": 10434010,
+          "rarity": 4,
+          "name": "Bloom the smile, Bloom the dream!",
+          "description": "安養寺 姫芽"
+        },
+        {
+          "id": 10334140,
+          "rarity": 4,
+          "name": "全方位キュン♡",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "id": 10334170,
+          "rarity": 4,
+          "name": "拝啓、未来の君へ",
+          "description": "大沢 瑠璃乃"
+        }
+      ]
+    },
+    {
+      "id": 2030712,
+      "exchange_ticket_name": "メンバーシップ【みらくらぱーく！】特典 《LIMITED》URセレクトチケット",
+      "exchange_cards": [
+        {
+          "id": 10235020,
+          "rarity": 5,
+          "name": "夏めきペイン",
+          "description": "藤島 慈"
+        },
+        {
+          "id": 10335020,
+          "rarity": 5,
+          "name": "夏めきペイン",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "id": 10235030,
+          "rarity": 5,
+          "name": "アイデンティティ",
+          "description": "藤島 慈"
+        },
+        {
+          "id": 10335040,
+          "rarity": 5,
+          "name": "アイデンティティ",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "id": 10235040,
+          "rarity": 5,
+          "name": "約束の舞踏会",
+          "description": "藤島 慈"
+        },
+        {
+          "id": 10335060,
+          "rarity": 5,
+          "name": "Trick ＆ Cute",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "id": 10235060,
+          "rarity": 5,
+          "name": "喫茶ハスノソラ",
+          "description": "藤島 慈"
+        },
+        {
+          "id": 10235080,
+          "rarity": 5,
+          "name": "冬のおくりもの",
+          "description": "藤島 慈"
+        },
+        {
+          "id": 10235090,
+          "rarity": 5,
+          "name": "Secret Christmas",
+          "description": "藤島 慈"
+        },
+        {
+          "id": 10335090,
+          "rarity": 5,
+          "name": "Link to the FUTURE",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "id": 10335130,
+          "rarity": 5,
+          "name": "Colorfulness",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "id": 10235120,
+          "rarity": 5,
+          "name": "ハッピー至上主義！",
+          "description": "藤島 慈"
+        },
+        {
+          "id": 10335140,
+          "rarity": 5,
+          "name": "悠久の舞踏会",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "id": 10235140,
+          "rarity": 5,
+          "name": "抱きしめる花びら",
+          "description": "藤島 慈"
+        },
+        {
+          "id": 10435020,
+          "rarity": 5,
+          "name": "アイデンティティ",
+          "description": "安養寺 姫芽"
+        },
+        {
+          "id": 10235150,
+          "rarity": 5,
+          "name": "365 Days",
+          "description": "藤島 慈"
+        },
+        {
+          "id": 10335160,
+          "rarity": 5,
+          "name": "織姫草紙",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "id": 10235170,
+          "rarity": 5,
+          "name": "PASSION!!!!!!",
+          "description": "藤島 慈"
+        },
+        {
+          "id": 10435060,
+          "rarity": 5,
+          "name": "PASSION!!!!!!",
+          "description": "安養寺 姫芽"
+        },
+        {
+          "id": 10335170,
+          "rarity": 5,
+          "name": "DEEPNESS",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "id": 10235180,
+          "rarity": 5,
+          "name": "DEEPNESS",
+          "description": "藤島 慈"
+        },
+        {
+          "id": 10435080,
+          "rarity": 5,
+          "name": "Link to the FUTURE",
+          "description": "安養寺 姫芽"
+        },
+        {
+          "id": 10335200,
+          "rarity": 5,
+          "name": "ジョーショーキリュー",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "id": 10235210,
+          "rarity": 5,
+          "name": "ジョーショーキリュー",
+          "description": "藤島 慈"
+        },
+        {
+          "id": 10235220,
+          "rarity": 5,
+          "name": "KEY of Like！",
+          "description": "藤島 慈"
+        },
+        {
+          "id": 10335220,
+          "rarity": 5,
+          "name": "AURORA FLOWER",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "id": 10435110,
+          "rarity": 5,
+          "name": "全方位キュン♡",
+          "description": "安養寺 姫芽"
+        },
+        {
+          "id": 10235230,
+          "rarity": 5,
+          "name": "全方位キュン♡",
+          "description": "藤島 慈"
+        },
+        {
+          "id": 10235240,
+          "rarity": 5,
+          "name": "いつでも、いつまでも",
+          "description": "藤島 慈"
+        },
+        {
+          "id": 10235200,
+          "rarity": 5,
+          "name": "久遠の銀河へ",
+          "description": "藤島 慈"
+        },
+        {
+          "id": 10435130,
+          "rarity": 5,
+          "name": "Her-bath-rium",
+          "description": "安養寺 姫芽"
+        },
+        {
+          "id": 10335230,
+          "rarity": 5,
+          "name": "WAWO!",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "id": 10435140,
+          "rarity": 5,
+          "name": "WAWO!",
+          "description": "安養寺 姫芽"
+        },
+        {
+          "id": 10435150,
+          "rarity": 5,
+          "name": "BLAST!!",
+          "description": "安養寺 姫芽"
+        },
+        {
+          "id": 10335240,
+          "rarity": 5,
+          "name": "アイドゥーミー！",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "id": 10335250,
+          "rarity": 5,
+          "name": "Very! Very! COCO夏っ",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "id": 10435160,
+          "rarity": 5,
+          "name": "Very! Very! COCO夏っ",
+          "description": "安養寺 姫芽"
+        },
+        {
+          "id": 10435170,
+          "rarity": 5,
+          "name": "ニャオシグニャル",
+          "description": "安養寺 姫芽"
+        },
+        {
+          "id": 10335260,
+          "rarity": 5,
+          "name": "ニャオシグニャル",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "id": 10435120,
+          "rarity": 5,
+          "name": "邂逅の舞踏会",
+          "description": "安養寺 姫芽"
+        },
+        {
+          "id": 10335270,
+          "rarity": 5,
+          "name": "一生に夢が咲くように",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "id": 10435210,
+          "rarity": 5,
+          "name": "Hip, hip, hooray!",
+          "description": "安養寺 姫芽"
+        },
+        {
+          "id": 10335310,
+          "rarity": 5,
+          "name": "Hip, hip, hooray!",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "id": 10435220,
+          "rarity": 5,
+          "name": "Echoes Beyond",
+          "description": "安養寺 姫芽"
+        },
+        {
+          "id": 10335330,
+          "rarity": 5,
+          "name": "Echoes Beyond",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "id": 10335280,
+          "rarity": 5,
+          "name": "眺望の地平から",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "id": 10435240,
+          "rarity": 5,
+          "name": "トモダチになれる場所",
+          "description": "安養寺 姫芽"
+        },
+        {
+          "id": 10335350,
+          "rarity": 5,
+          "name": "トモダチになれる場所",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "id": 10335360,
+          "rarity": 5,
+          "name": "今、過去、未来の三原色",
+          "description": "大沢 瑠璃乃"
+        }
+      ]
+    }
+  ]
+}

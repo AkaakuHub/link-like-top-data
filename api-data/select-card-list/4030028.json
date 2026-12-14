@@ -1,0 +1,24 @@
+{
+  "select_ticket_list": [
+    {
+      "exchange_ticket_name": "SRセレクトチケット（104期通常のみ）",
+      "cards": [
+        {
+          "rarity": "SR",
+          "name": "アオクハルカ",
+          "description": "百生 吟子"
+        },
+        {
+          "rarity": "SR",
+          "name": "月夜見海月",
+          "description": "乙宗 梢"
+        },
+        {
+          "rarity": "SR",
+          "name": "聖夜譚",
+          "description": "百生 吟子"
+        }
+      ]
+    }
+  ]
+}

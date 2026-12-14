@@ -1,0 +1,164 @@
+{
+  "select_ticket_list": [
+    {
+      "exchange_ticket_name": "SRセレクトチケット（103期通常のみ）",
+      "cards": [
+        {
+          "rarity": "SR",
+          "name": "水彩世界",
+          "description": "日野下花帆"
+        },
+        {
+          "rarity": "SR",
+          "name": "Grace Phrase",
+          "description": "乙宗梢"
+        },
+        {
+          "rarity": "SR",
+          "name": "AWOKE",
+          "description": "村野さやか"
+        },
+        {
+          "rarity": "SR",
+          "name": "Vivid Phrase",
+          "description": "夕霧綴理"
+        },
+        {
+          "rarity": "SR",
+          "name": "R's One Day",
+          "description": "大沢瑠璃乃"
+        },
+        {
+          "rarity": "SR",
+          "name": "M's One Day",
+          "description": "藤島慈"
+        },
+        {
+          "rarity": "SR",
+          "name": "Reflection in the mirror",
+          "description": "日野下花帆"
+        },
+        {
+          "rarity": "SR",
+          "name": "水彩世界",
+          "description": "乙宗梢"
+        },
+        {
+          "rarity": "SR",
+          "name": "Sparkly Spot",
+          "description": "村野さやか"
+        },
+        {
+          "rarity": "SR",
+          "name": "AWOKE",
+          "description": "夕霧綴理"
+        },
+        {
+          "rarity": "SR",
+          "name": "@いっつぁどりーみんわーるど！",
+          "description": "大沢瑠璃乃"
+        },
+        {
+          "rarity": "SR",
+          "name": "@いっつぁどりーみんわーるど！",
+          "description": "藤島慈"
+        },
+        {
+          "rarity": "SR",
+          "name": "Sparkly Spot",
+          "description": "夕霧綴理"
+        },
+        {
+          "rarity": "SR",
+          "name": "薫風の調べ",
+          "description": "乙宗梢"
+        },
+        {
+          "rarity": "SR",
+          "name": "薫風の調べ",
+          "description": "夕霧綴理"
+        },
+        {
+          "rarity": "SR",
+          "name": "朝顔令嬢",
+          "description": "日野下 花帆"
+        },
+        {
+          "rarity": "SR",
+          "name": "朝顔令嬢",
+          "description": "乙宗 梢"
+        },
+        {
+          "rarity": "SR",
+          "name": "はじける☆オレンジソーダ",
+          "description": "日野下 花帆"
+        },
+        {
+          "rarity": "SR",
+          "name": "はじける☆ブルーソーダ",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "SR",
+          "name": "世界中を夢中に",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "rarity": "SR",
+          "name": "世界中を夢中に",
+          "description": "藤島 慈"
+        },
+        {
+          "rarity": "SR",
+          "name": "ゆのくにガールズ！",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "rarity": "SR",
+          "name": "ゆのくにガールズ！",
+          "description": "藤島 慈"
+        },
+        {
+          "rarity": "SR",
+          "name": "宇宙演舞☆うさぴょん",
+          "description": "日野下 花帆"
+        },
+        {
+          "rarity": "SR",
+          "name": "宇宙演舞☆うさぴょん",
+          "description": "藤島 慈"
+        },
+        {
+          "rarity": "SR",
+          "name": "コットン=ユートピア",
+          "description": "夕霧 綴理"
+        },
+        {
+          "rarity": "SR",
+          "name": "コットン=ユートピア",
+          "description": "藤島 慈"
+        },
+        {
+          "rarity": "SR",
+          "name": "迎春 -食-",
+          "description": "日野下 花帆"
+        },
+        {
+          "rarity": "SR",
+          "name": "迎春 -舞-",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "SR",
+          "name": "節分 -妖-",
+          "description": "夕霧 綴理"
+        },
+        {
+          "rarity": "SR",
+          "name": "節分 -艶-",
+          "description": "藤島 慈"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,372 @@
+{
+  "title": "2023 GRADUATION LIMITED COLLECTION MEMORY",
+  "giftless": false,
+  "paidlimited": false,
+  "notice": "{\"mainTitle\":\"\",\"mainMessages\":[],\"noteTitle\":\"諸注意\",\"noteMessages\":[\"・期間および内容は予告なく変更される場合があります。\",\"・ガチャより獲得できる「引き換えPt.」は「2024 GRADUATION LIMITED COLLECTION」および「2023 GRADUATION LIMITED COLLECTION MEMORY」および「2024 GRADUATION LIMITED COLLECTION AFTER」でのみ使用できます。\",\"・表示されている提供割合は、\",\"　表示上小数点第3位以下を切り捨てしているため、\",\"　すべてを合算しても100%にならない場合があります。\",\"・ガチャは1回ごとに提供割合に基づいて抽選を行います。\",\"　そのため、提供割合1%のカードが100回中1回必ず獲得できるわけではありません。\",\"・ガチャで出現するカードの提供割合は、カードによって異なります。\",\"・本ガチャで既に所持しているカードが排出された場合、\",\"　そのカードは自動的に「ペタルコイン」と「同カードの解放Pt.」に変換されます。\",\"　そのため、同じカードを重複して獲得することはできません。\",\"・通信状況やガチャを引くタイミングによっては、\",\"　表示が乱れたりエラーとなったりする場合がありますが、\",\"　SIsCaが消費されていればカードの獲得は正常に完了しています。\",\"・1日1回限定の割引ガチャは、有償SIsCaでのみ引くことができます。\",\"・1日1回限定の割引ガチャは、毎日「04:00」にリセットされます。\"],\"guaranteeMessages\":[\"ガチャを引き、カードを1枚獲得するごとに、「引き換えPt.」を「1pt」獲得できます。\",\"既に所持しているカードを獲得した場合も、引き換えPt.を獲得できます。\",\"引き換えPt.の有効期限は「2023 GRADUATION LIMITED COLLECTION MEMORY」の開催期間中までとなりますので、ご注意ください。\",\"有効期限を過ぎると、引き換えPt.「1pt」あたりペタルコイン「1枚」に変換されます。\"],\"limitBreakMessages\":[\"既に所持しているカードが排出されることもあります。\",\"既に所持しているカードが排出された場合は、「解放Pt.」と「ペタルコイン」が獲得できます。\",\"それぞれ、所持数上限に達している場合には獲得できません。\",\"※カードごとの解放 Pt.の所持数上限: 9,999\",\"※ペタルコインの所持数上限:999,999,999\"],\"giftBonusMessages\":[\"「2023 GRADUATION LIMITED COLLECTION MEMORY」ガチャを引くと、引いたカードの枚数と同じ数だけギフトボーナスの抽選が行われます。\",\"獲得したギフトはWith×MEETSやFes×LIVEで使用できます。\",\"所持数上限に達している場合には獲得できません。\",\"※ギフトごとの所持数上限：9,999\"]}",
+  "rates": [
+    {
+      "min": 1,
+      "max": 9,
+      "rarities": [
+        {
+          "name": "UR",
+          "odds": 300000
+        },
+        {
+          "name": "SR",
+          "odds": 1800000
+        },
+        {
+          "name": "R",
+          "odds": 7900000
+        }
+      ],
+      "cards": [
+        {
+          "rarity": "UR",
+          "name": "桃節銘記",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": "graduation",
+          "odds": 60000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "桃節銘記",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": "graduation",
+          "odds": 60000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "抱きしめる花びら",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": "graduation",
+          "odds": 60000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "抱きしめる花びら",
+          "description": "藤島 慈",
+          "pickup": false,
+          "limited": "graduation",
+          "odds": 60000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "蓮ノ空女学院スクールアイドルクラブ101期生",
+          "description": "大賀美 沙知",
+          "pickup": false,
+          "limited": "graduation",
+          "odds": 60000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "桃節銘記",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": "graduation",
+          "odds": 450000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "桃節銘記",
+          "description": "村野 さやか",
+          "pickup": false,
+          "limited": "graduation",
+          "odds": 450000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "抱きしめる花びら",
+          "description": "村野 さやか",
+          "pickup": false,
+          "limited": "graduation",
+          "odds": 450000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "抱きしめる花びら",
+          "description": "大沢 瑠璃乃",
+          "pickup": false,
+          "limited": "graduation",
+          "odds": 450000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "オーロラスカイ",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 658333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "オーロラスカイ",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 658333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "オーロラスカイ",
+          "description": "村野 さやか",
+          "pickup": false,
+          "limited": null,
+          "odds": 658333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "オーロラスカイ",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": null,
+          "odds": 658333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "オーロラスカイ",
+          "description": "大沢 瑠璃乃",
+          "pickup": false,
+          "limited": null,
+          "odds": 658333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "オーロラスカイ",
+          "description": "藤島 慈",
+          "pickup": false,
+          "limited": null,
+          "odds": 658333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "華紺青",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 658333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "華紺青",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 658333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "華紺青",
+          "description": "村野 さやか",
+          "pickup": false,
+          "limited": null,
+          "odds": 658334,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "華紺青",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": null,
+          "odds": 658334,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "華紺青",
+          "description": "大沢 瑠璃乃",
+          "pickup": false,
+          "limited": null,
+          "odds": 658334,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "華紺青",
+          "description": "藤島 慈",
+          "pickup": false,
+          "limited": null,
+          "odds": 658334,
+          "IsParallel": false
+        }
+      ],
+      "items": [
+        {
+          "rank": 1,
+          "name": "花束（プレミアム）",
+          "quantity": 1,
+          "odds": 100000
+        },
+        {
+          "rank": 2,
+          "name": "花束（スペシャル）",
+          "quantity": 5,
+          "odds": 300000
+        },
+        {
+          "rank": 3,
+          "name": "花束（スペシャル）",
+          "quantity": 3,
+          "odds": 500000
+        },
+        {
+          "rank": 4,
+          "name": "花束（スタンダード）",
+          "quantity": 3,
+          "odds": 900000
+        },
+        {
+          "rank": 5,
+          "name": "花束（スタンダード）",
+          "quantity": 2,
+          "odds": 2200000
+        },
+        {
+          "rank": 6,
+          "name": "花束（スタンダード）",
+          "quantity": 1,
+          "odds": 6000000
+        }
+      ]
+    },
+    {
+      "min": 10,
+      "max": 10,
+      "rarities": [
+        {
+          "name": "UR",
+          "odds": 300000
+        },
+        {
+          "name": "SR",
+          "odds": 9700000
+        }
+      ],
+      "cards": [
+        {
+          "rarity": "UR",
+          "name": "桃節銘記",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": "graduation",
+          "odds": 60000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "桃節銘記",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": "graduation",
+          "odds": 60000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "抱きしめる花びら",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": "graduation",
+          "odds": 60000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "抱きしめる花びら",
+          "description": "藤島 慈",
+          "pickup": false,
+          "limited": "graduation",
+          "odds": 60000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "蓮ノ空女学院スクールアイドルクラブ101期生",
+          "description": "大賀美 沙知",
+          "pickup": false,
+          "limited": "graduation",
+          "odds": 60000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "桃節銘記",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": "graduation",
+          "odds": 2425000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "桃節銘記",
+          "description": "村野 さやか",
+          "pickup": false,
+          "limited": "graduation",
+          "odds": 2425000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "抱きしめる花びら",
+          "description": "村野 さやか",
+          "pickup": false,
+          "limited": "graduation",
+          "odds": 2425000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "抱きしめる花びら",
+          "description": "大沢 瑠璃乃",
+          "pickup": false,
+          "limited": "graduation",
+          "odds": 2425000,
+          "IsParallel": false
+        }
+      ],
+      "items": [
+        {
+          "rank": 1,
+          "name": "花束（プレミアム）",
+          "quantity": 1,
+          "odds": 100000
+        },
+        {
+          "rank": 2,
+          "name": "花束（スペシャル）",
+          "quantity": 5,
+          "odds": 300000
+        },
+        {
+          "rank": 3,
+          "name": "花束（スペシャル）",
+          "quantity": 3,
+          "odds": 9600000
+        }
+      ]
+    }
+  ]
+}

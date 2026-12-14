@@ -1,0 +1,54 @@
+{
+  "select_ticket_list": [
+    {
+      "exchange_ticket_name": "メンバーシップ【Edel Note】特典 URセレクトチケット（通常/GP PRIZEのみ）",
+      "cards": [
+        {
+          "rarity": "UR",
+          "name": "Dream Believers",
+          "description": "桂城 泉"
+        },
+        {
+          "rarity": "UR",
+          "name": "Dream Believers",
+          "description": "セラス 柳田 リリエンフェルト"
+        },
+        {
+          "rarity": "UR",
+          "name": "天地黎明",
+          "description": "桂城 泉"
+        },
+        {
+          "rarity": "UR",
+          "name": "天地黎明",
+          "description": "セラス 柳田 リリエンフェルト"
+        },
+        {
+          "rarity": "UR",
+          "name": "蒼のツバメ",
+          "description": "桂城 泉"
+        },
+        {
+          "rarity": "UR",
+          "name": "片翼のトリバガ",
+          "description": "桂城 泉"
+        },
+        {
+          "rarity": "UR",
+          "name": "片翼のトリバガ",
+          "description": "セラス 柳田 リリエンフェルト"
+        },
+        {
+          "rarity": "UR",
+          "name": "蓮ノ空歌留多",
+          "description": "桂城 泉"
+        },
+        {
+          "rarity": "UR",
+          "name": "蓮ノ空歌留多",
+          "description": "セラス 柳田 リリエンフェルト"
+        }
+      ]
+    }
+  ]
+}

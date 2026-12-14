@@ -1,0 +1,24 @@
+{
+  "select_ticket_list": [
+    {
+      "exchange_ticket_name": "【TRY TRY SELECT!!!】URセレクトチケット",
+      "cards": [
+        {
+          "rarity": "UR",
+          "name": "ハッピー至上主義！",
+          "description": "藤島 慈"
+        },
+        {
+          "rarity": "UR",
+          "name": "Colorfulness",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "rarity": "UR",
+          "name": "Colorfulness",
+          "description": "夕霧 綴理"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,559 @@
+{
+  "select_ticket_list": [
+    {
+      "exchange_ticket_name": "URセレクトチケット（通常/GP PRIZEのみ）",
+      "cards": [
+        {
+          "rarity": "UR",
+          "name": "Dream Believers",
+          "description": "日野下花帆"
+        },
+        {
+          "rarity": "UR",
+          "name": "Dream Believers",
+          "description": "乙宗梢"
+        },
+        {
+          "rarity": "UR",
+          "name": "Dream Believers",
+          "description": "村野さやか"
+        },
+        {
+          "rarity": "UR",
+          "name": "Dream Believers",
+          "description": "夕霧綴理"
+        },
+        {
+          "rarity": "UR",
+          "name": "Dream Believers",
+          "description": "大沢瑠璃乃"
+        },
+        {
+          "rarity": "UR",
+          "name": "Dream Believers",
+          "description": "藤島慈"
+        },
+        {
+          "rarity": "UR",
+          "name": "Reflection in the mirror",
+          "description": "乙宗梢"
+        },
+        {
+          "rarity": "UR",
+          "name": "薫風の調べ",
+          "description": "日野下花帆"
+        },
+        {
+          "rarity": "UR",
+          "name": "薫風の調べ",
+          "description": "村野さやか"
+        },
+        {
+          "rarity": "UR",
+          "name": "ツキマカセ",
+          "description": "村野さやか"
+        },
+        {
+          "rarity": "UR",
+          "name": "ツキマカセ",
+          "description": "夕霧綴理"
+        },
+        {
+          "rarity": "UR",
+          "name": "フォーチュンムービー",
+          "description": "日野下 花帆"
+        },
+        {
+          "rarity": "UR",
+          "name": "フォーチュンムービー",
+          "description": "乙宗 梢"
+        },
+        {
+          "rarity": "UR",
+          "name": "雨と紫陽花に唄へば",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "UR",
+          "name": "金魚◎花火",
+          "description": "乙宗 梢"
+        },
+        {
+          "rarity": "UR",
+          "name": "朝顔令嬢",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "UR",
+          "name": "朝顔令嬢",
+          "description": "夕霧 綴理"
+        },
+        {
+          "rarity": "UR",
+          "name": "金魚◎花火",
+          "description": "夕霧 綴理"
+        },
+        {
+          "rarity": "UR",
+          "name": "はじける☆メロンソーダ",
+          "description": "乙宗 梢"
+        },
+        {
+          "rarity": "UR",
+          "name": "はじける☆スイカソーダ",
+          "description": "夕霧 綴理"
+        },
+        {
+          "rarity": "UR",
+          "name": "ドルフィン〰ビーチ",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "UR",
+          "name": "夏めきペイン",
+          "description": "日野下 花帆"
+        },
+        {
+          "rarity": "UR",
+          "name": "yours ever",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "rarity": "UR",
+          "name": "ゆのくにガールズ！",
+          "description": "日野下 花帆"
+        },
+        {
+          "rarity": "UR",
+          "name": "ゆのくにガールズ！",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "UR",
+          "name": "Take It Over",
+          "description": "夕霧 綴理"
+        },
+        {
+          "rarity": "UR",
+          "name": "Au Bord du Lac",
+          "description": "藤島 慈"
+        },
+        {
+          "rarity": "UR",
+          "name": "宇宙警察★うさぴょん",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "UR",
+          "name": "宇宙警察★うさぴょん",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "rarity": "UR",
+          "name": "Trick ＆ Cute",
+          "description": "夕霧 綴理"
+        },
+        {
+          "rarity": "UR",
+          "name": "喫茶ハスノソラ",
+          "description": "日野下 花帆"
+        },
+        {
+          "rarity": "UR",
+          "name": "コットン=ユートピア",
+          "description": "日野下 花帆"
+        },
+        {
+          "rarity": "UR",
+          "name": "コットン=ユートピア",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "rarity": "UR",
+          "name": "ツバサ・ラ・リベルテ",
+          "description": "藤島 慈"
+        },
+        {
+          "rarity": "UR",
+          "name": "プチパティシエール",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "rarity": "UR",
+          "name": "Link to the FUTURE",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "UR",
+          "name": "蓮ノ空歌留多",
+          "description": "乙宗 梢"
+        },
+        {
+          "rarity": "UR",
+          "name": "蓮ノ空歌留多",
+          "description": "夕霧 綴理"
+        },
+        {
+          "rarity": "UR",
+          "name": "蓮ノ空歌留多",
+          "description": "藤島 慈"
+        },
+        {
+          "rarity": "UR",
+          "name": "ハクチューアラモード",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "rarity": "UR",
+          "name": "ハクチューアラモード",
+          "description": "藤島 慈"
+        },
+        {
+          "rarity": "UR",
+          "name": "ミルク",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "rarity": "UR",
+          "name": "蓮ノ空歌留多",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "UR",
+          "name": "蓮ノ空歌留多",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "rarity": "UR",
+          "name": "蓮ノ空歌留多",
+          "description": "日野下 花帆"
+        },
+        {
+          "rarity": "UR",
+          "name": "Colorfulness",
+          "description": "夕霧 綴理"
+        },
+        {
+          "rarity": "UR",
+          "name": "おしえて♡ティーチャー",
+          "description": "藤島 慈"
+        },
+        {
+          "rarity": "UR",
+          "name": "抱きしめる花びら",
+          "description": "乙宗 梢"
+        },
+        {
+          "rarity": "UR",
+          "name": "Dream Believers",
+          "description": "百生 吟子"
+        },
+        {
+          "rarity": "UR",
+          "name": "Dream Believers",
+          "description": "徒町 小鈴"
+        },
+        {
+          "rarity": "UR",
+          "name": "Dream Believers",
+          "description": "安養寺 姫芽"
+        },
+        {
+          "rarity": "UR",
+          "name": "Sparkly Spot",
+          "description": "徒町 小鈴"
+        },
+        {
+          "rarity": "UR",
+          "name": "青嵐の鯉流し",
+          "description": "百生 吟子"
+        },
+        {
+          "rarity": "UR",
+          "name": "青嵐の鯉流し",
+          "description": "安養寺 姫芽"
+        },
+        {
+          "rarity": "UR",
+          "name": "レディバグ",
+          "description": "徒町 小鈴"
+        },
+        {
+          "rarity": "UR",
+          "name": "レディバグ",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "UR",
+          "name": "レディバグ",
+          "description": "夕霧 綴理"
+        },
+        {
+          "rarity": "UR",
+          "name": "みらくりえーしょん",
+          "description": "安養寺姫芽"
+        },
+        {
+          "rarity": "UR",
+          "name": "みらくりえーしょん",
+          "description": "大沢瑠璃乃"
+        },
+        {
+          "rarity": "UR",
+          "name": "アオクハルカ",
+          "description": "日野下 花帆"
+        },
+        {
+          "rarity": "UR",
+          "name": "アオクハルカ",
+          "description": "乙宗 梢"
+        },
+        {
+          "rarity": "UR",
+          "name": "みらくりえーしょん",
+          "description": "藤島慈"
+        },
+        {
+          "rarity": "UR",
+          "name": "みらくりえーしょん/雅",
+          "description": "安養寺 姫芽"
+        },
+        {
+          "rarity": "UR",
+          "name": "Proof",
+          "description": "徒町 小鈴"
+        },
+        {
+          "rarity": "UR",
+          "name": "Proof",
+          "description": "夕霧 綴理"
+        },
+        {
+          "rarity": "UR",
+          "name": "Proof",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "UR",
+          "name": "月夜見海月",
+          "description": "百生 吟子"
+        },
+        {
+          "rarity": "UR",
+          "name": "月夜見海月",
+          "description": "日野下 花帆"
+        },
+        {
+          "rarity": "UR",
+          "name": "ファンファーレ！！！",
+          "description": "安養寺 姫芽"
+        },
+        {
+          "rarity": "UR",
+          "name": "ファンファーレ！！！",
+          "description": "藤島 慈"
+        },
+        {
+          "rarity": "UR",
+          "name": "紅葉乃舞姫",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "UR",
+          "name": "紅葉乃舞姫",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "rarity": "UR",
+          "name": "ファンファーレ！！！",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "rarity": "UR",
+          "name": "Link to the FUTURE",
+          "description": "百生 吟子"
+        },
+        {
+          "rarity": "UR",
+          "name": "バアドケージ",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "UR",
+          "name": "聖夜譚",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "UR",
+          "name": "聖夜譚",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "rarity": "UR",
+          "name": "KEY of Like！",
+          "description": "乙宗 梢"
+        },
+        {
+          "rarity": "UR",
+          "name": "蓮ノ空歌留多",
+          "description": "百生 吟子"
+        },
+        {
+          "rarity": "UR",
+          "name": "蓮ノ空歌留多",
+          "description": "徒町 小鈴"
+        },
+        {
+          "rarity": "UR",
+          "name": "蓮ノ空歌留多",
+          "description": "安養寺 姫芽"
+        },
+        {
+          "rarity": "UR",
+          "name": "ユメワズライ",
+          "description": "百生 吟子"
+        },
+        {
+          "rarity": "UR",
+          "name": "Dream Believers",
+          "description": "桂城 泉"
+        },
+        {
+          "rarity": "UR",
+          "name": "Dream Believers",
+          "description": "セラス 柳田 リリエンフェルト"
+        },
+        {
+          "rarity": "UR",
+          "name": "37.5℃のファンタジー",
+          "description": "百生 吟子"
+        },
+        {
+          "rarity": "UR",
+          "name": "アイマイメーデー",
+          "description": "徒町 小鈴"
+        },
+        {
+          "rarity": "UR",
+          "name": "Her-bath-rium",
+          "description": "日野下花帆"
+        },
+        {
+          "rarity": "UR",
+          "name": "Her-bath-rium",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "UR",
+          "name": "天地黎明",
+          "description": "桂城 泉"
+        },
+        {
+          "rarity": "UR",
+          "name": "天地黎明",
+          "description": "セラス 柳田 リリエンフェルト"
+        },
+        {
+          "rarity": "UR",
+          "name": "アイドゥーミー！",
+          "description": "日野下 花帆"
+        },
+        {
+          "rarity": "UR",
+          "name": "蒼のツバメ",
+          "description": "桂城 泉"
+        },
+        {
+          "rarity": "UR",
+          "name": "片翼のトリバガ",
+          "description": "桂城 泉"
+        },
+        {
+          "rarity": "UR",
+          "name": "片翼のトリバガ",
+          "description": "セラス 柳田 リリエンフェルト"
+        },
+        {
+          "rarity": "UR",
+          "name": "蒼のツバメ",
+          "description": "百生 吟子"
+        },
+        {
+          "rarity": "UR",
+          "name": "バイタルサイン",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "rarity": "UR",
+          "name": "バイタルサイン",
+          "description": "安養寺 姫芽"
+        },
+        {
+          "rarity": "UR",
+          "name": "一生に夢が咲くように",
+          "description": "徒町 小鈴"
+        },
+        {
+          "rarity": "UR",
+          "name": "Poupée en Lotus",
+          "description": "日野下 花帆"
+        },
+        {
+          "rarity": "UR",
+          "name": "Poupée en Lotus",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "rarity": "UR",
+          "name": "Poupée en Lotus",
+          "description": "徒町 小鈴"
+        },
+        {
+          "rarity": "UR",
+          "name": "Sayo-Shigure",
+          "description": "百生 吟子"
+        },
+        {
+          "rarity": "UR",
+          "name": "Sayo-Shigure",
+          "description": "日野下 花帆"
+        },
+        {
+          "rarity": "UR",
+          "name": "雪舞う空と二秒の永遠",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "rarity": "UR",
+          "name": "蓮ノ空歌留多",
+          "description": "桂城 泉"
+        },
+        {
+          "rarity": "UR",
+          "name": "蓮ノ空歌留多",
+          "description": "セラス 柳田 リリエンフェルト"
+        },
+        {
+          "rarity": "UR",
+          "name": "リブウト",
+          "description": "徒町 小鈴"
+        },
+        {
+          "rarity": "UR",
+          "name": "リブウト",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "UR",
+          "name": "Jolie Mademoiselle",
+          "description": "徒町 小鈴"
+        },
+        {
+          "rarity": "UR",
+          "name": "拝啓、未来の君へ",
+          "description": "村野 さやか"
+        }
+      ]
+    }
+  ]
+}

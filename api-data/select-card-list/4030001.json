@@ -1,0 +1,154 @@
+{
+  "select_ticket_list": [
+    {
+      "exchange_ticket_name": "【ユニット甲子園2024】URセレクトチケット",
+      "cards": [
+        {
+          "rarity": "UR",
+          "name": "Dream Believers",
+          "description": "乙宗梢"
+        },
+        {
+          "rarity": "UR",
+          "name": "Dream Believers",
+          "description": "夕霧綴理"
+        },
+        {
+          "rarity": "UR",
+          "name": "Dream Believers",
+          "description": "藤島慈"
+        },
+        {
+          "rarity": "UR",
+          "name": "Dream Believers",
+          "description": "日野下花帆"
+        },
+        {
+          "rarity": "UR",
+          "name": "Dream Believers",
+          "description": "村野さやか"
+        },
+        {
+          "rarity": "UR",
+          "name": "Dream Believers",
+          "description": "大沢瑠璃乃"
+        },
+        {
+          "rarity": "UR",
+          "name": "Reflection in the mirror",
+          "description": "乙宗梢"
+        },
+        {
+          "rarity": "UR",
+          "name": "薫風の調べ",
+          "description": "日野下花帆"
+        },
+        {
+          "rarity": "UR",
+          "name": "薫風の調べ",
+          "description": "村野さやか"
+        },
+        {
+          "rarity": "UR",
+          "name": "ツキマカセ",
+          "description": "村野さやか"
+        },
+        {
+          "rarity": "UR",
+          "name": "ツキマカセ",
+          "description": "夕霧綴理"
+        },
+        {
+          "rarity": "UR",
+          "name": "フォーチュンムービー",
+          "description": "日野下 花帆"
+        },
+        {
+          "rarity": "UR",
+          "name": "フォーチュンムービー",
+          "description": "乙宗 梢"
+        },
+        {
+          "rarity": "UR",
+          "name": "朝顔令嬢",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "UR",
+          "name": "朝顔令嬢",
+          "description": "夕霧 綴理"
+        },
+        {
+          "rarity": "UR",
+          "name": "はじける☆メロンソーダ",
+          "description": "乙宗 梢"
+        },
+        {
+          "rarity": "UR",
+          "name": "はじける☆スイカソーダ",
+          "description": "夕霧 綴理"
+        },
+        {
+          "rarity": "UR",
+          "name": "ゆのくにガールズ！",
+          "description": "日野下 花帆"
+        },
+        {
+          "rarity": "UR",
+          "name": "ゆのくにガールズ！",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "UR",
+          "name": "宇宙警察★うさぴょん",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "UR",
+          "name": "宇宙警察★うさぴょん",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "rarity": "UR",
+          "name": "コットン=ユートピア",
+          "description": "日野下 花帆"
+        },
+        {
+          "rarity": "UR",
+          "name": "コットン=ユートピア",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "rarity": "UR",
+          "name": "蓮ノ空歌留多",
+          "description": "乙宗 梢"
+        },
+        {
+          "rarity": "UR",
+          "name": "蓮ノ空歌留多",
+          "description": "夕霧 綴理"
+        },
+        {
+          "rarity": "UR",
+          "name": "ハクチューアラモード",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "rarity": "UR",
+          "name": "ハクチューアラモード",
+          "description": "藤島 慈"
+        },
+        {
+          "rarity": "UR",
+          "name": "蓮ノ空歌留多",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "UR",
+          "name": "蓮ノ空歌留多",
+          "description": "大沢 瑠璃乃"
+        }
+      ]
+    }
+  ]
+}

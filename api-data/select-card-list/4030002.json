@@ -1,0 +1,59 @@
+{
+  "select_ticket_list": [
+    {
+      "exchange_ticket_name": "【スリーズブーケ】SRセレクトチケット（103期通常のみ）",
+      "cards": [
+        {
+          "rarity": "SR",
+          "name": "水彩世界",
+          "description": "日野下花帆"
+        },
+        {
+          "rarity": "SR",
+          "name": "Grace Phrase",
+          "description": "乙宗梢"
+        },
+        {
+          "rarity": "SR",
+          "name": "Reflection in the mirror",
+          "description": "日野下花帆"
+        },
+        {
+          "rarity": "SR",
+          "name": "水彩世界",
+          "description": "乙宗梢"
+        },
+        {
+          "rarity": "SR",
+          "name": "薫風の調べ",
+          "description": "乙宗梢"
+        },
+        {
+          "rarity": "SR",
+          "name": "朝顔令嬢",
+          "description": "日野下 花帆"
+        },
+        {
+          "rarity": "SR",
+          "name": "朝顔令嬢",
+          "description": "乙宗 梢"
+        },
+        {
+          "rarity": "SR",
+          "name": "はじける☆オレンジソーダ",
+          "description": "日野下 花帆"
+        },
+        {
+          "rarity": "SR",
+          "name": "宇宙演舞☆うさぴょん",
+          "description": "日野下 花帆"
+        },
+        {
+          "rarity": "SR",
+          "name": "迎春 -食-",
+          "description": "日野下 花帆"
+        }
+      ]
+    }
+  ]
+}

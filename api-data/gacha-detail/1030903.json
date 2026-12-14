@@ -1,0 +1,402 @@
+{
+  "title": "2023 AUTUMN LIMITED COLLECTION PREMIUM",
+  "giftless": true,
+  "paidlimited": true,
+  "notice": "",
+  "rates": [
+    {
+      "min": 1,
+      "max": 9,
+      "rarities": [
+        {
+          "name": "UR",
+          "odds": 300000
+        },
+        {
+          "name": "SR",
+          "odds": 1800000
+        },
+        {
+          "name": "R",
+          "odds": 7900000
+        }
+      ],
+      "cards": [
+        {
+          "rarity": "UR",
+          "name": "秋色カントリーロード",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": "autumn",
+          "odds": 30000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "秋色カントリーロード",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": "autumn",
+          "odds": 30000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "アイデンティティ",
+          "description": "大沢 瑠璃乃",
+          "pickup": false,
+          "limited": "autumn",
+          "odds": 30000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "アイデンティティ",
+          "description": "藤島 慈",
+          "pickup": false,
+          "limited": "autumn",
+          "odds": 30000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "Trick ＆ Cute",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": "autumn",
+          "odds": 30000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "Trick ＆ Cute",
+          "description": "大沢 瑠璃乃",
+          "pickup": false,
+          "limited": "autumn",
+          "odds": 30000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "喫茶ハスノソラ",
+          "description": "村野 さやか",
+          "pickup": false,
+          "limited": "autumn",
+          "odds": 30000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "喫茶ハスノソラ",
+          "description": "藤島 慈",
+          "pickup": false,
+          "limited": "autumn",
+          "odds": 30000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "ツバサ・ラ・リベルテ",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": "autumn",
+          "odds": 30000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "ツバサ・ラ・リベルテ",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": "autumn",
+          "odds": 30000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "素顔のピクセル",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": "autumn",
+          "odds": 225000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "素顔のピクセル",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": "autumn",
+          "odds": 225000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "Trick ＆ Cute",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": "autumn",
+          "odds": 225000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "Trick ＆ Cute",
+          "description": "藤島 慈",
+          "pickup": false,
+          "limited": "autumn",
+          "odds": 225000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "喫茶ハスノソラ",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": "autumn",
+          "odds": 225000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "喫茶ハスノソラ",
+          "description": "大沢 瑠璃乃",
+          "pickup": false,
+          "limited": "autumn",
+          "odds": 225000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "ツバサ・ラ・リベルテ",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": "autumn",
+          "odds": 225000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "ツバサ・ラ・リベルテ",
+          "description": "村野 さやか",
+          "pickup": false,
+          "limited": "autumn",
+          "odds": 225000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "オーロラスカイ",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 658333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "オーロラスカイ",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 658333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "オーロラスカイ",
+          "description": "村野 さやか",
+          "pickup": false,
+          "limited": null,
+          "odds": 658333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "オーロラスカイ",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": null,
+          "odds": 658333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "オーロラスカイ",
+          "description": "大沢 瑠璃乃",
+          "pickup": false,
+          "limited": null,
+          "odds": 658333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "オーロラスカイ",
+          "description": "藤島 慈",
+          "pickup": false,
+          "limited": null,
+          "odds": 658333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "華紺青",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 658333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "華紺青",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 658333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "華紺青",
+          "description": "村野 さやか",
+          "pickup": false,
+          "limited": null,
+          "odds": 658334,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "華紺青",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": null,
+          "odds": 658334,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "華紺青",
+          "description": "大沢 瑠璃乃",
+          "pickup": false,
+          "limited": null,
+          "odds": 658334,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "華紺青",
+          "description": "藤島 慈",
+          "pickup": false,
+          "limited": null,
+          "odds": 658334,
+          "IsParallel": false
+        }
+      ],
+      "items": []
+    },
+    {
+      "min": 10,
+      "max": 10,
+      "rarities": [
+        {
+          "name": "UR",
+          "odds": 10000000
+        }
+      ],
+      "cards": [
+        {
+          "rarity": "UR",
+          "name": "秋色カントリーロード",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": "autumn",
+          "odds": 1000000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "秋色カントリーロード",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": "autumn",
+          "odds": 1000000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "アイデンティティ",
+          "description": "大沢 瑠璃乃",
+          "pickup": false,
+          "limited": "autumn",
+          "odds": 1000000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "アイデンティティ",
+          "description": "藤島 慈",
+          "pickup": false,
+          "limited": "autumn",
+          "odds": 1000000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "Trick ＆ Cute",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": "autumn",
+          "odds": 1000000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "Trick ＆ Cute",
+          "description": "大沢 瑠璃乃",
+          "pickup": false,
+          "limited": "autumn",
+          "odds": 1000000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "喫茶ハスノソラ",
+          "description": "村野 さやか",
+          "pickup": false,
+          "limited": "autumn",
+          "odds": 1000000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "喫茶ハスノソラ",
+          "description": "藤島 慈",
+          "pickup": false,
+          "limited": "autumn",
+          "odds": 1000000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "ツバサ・ラ・リベルテ",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": "autumn",
+          "odds": 1000000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "ツバサ・ラ・リベルテ",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": "autumn",
+          "odds": 1000000,
+          "IsParallel": false
+        }
+      ],
+      "items": []
+    }
+  ]
+}

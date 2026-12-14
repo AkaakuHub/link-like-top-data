@@ -1,0 +1,19 @@
+{
+  "select_ticket_list": [
+    {
+      "exchange_ticket_name": "【WAWO!】URセレクトチケット",
+      "cards": [
+        {
+          "rarity": "UR",
+          "name": "WAWO!",
+          "description": "安養寺姫芽"
+        },
+        {
+          "rarity": "UR",
+          "name": "WAWO!",
+          "description": "大沢瑠璃乃"
+        }
+      ]
+    }
+  ]
+}

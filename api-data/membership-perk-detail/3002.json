@@ -1,0 +1,854 @@
+{
+  "name": "メンバーシップ【DOLLCHESTRA】",
+  "description": "DOLLCHESTRAのメンバーシップです。",
+  "start_time": "2023-10-01T01:00:00Z",
+  "end_time": "2026-04-06T02:59:59Z",
+  "select_ticket_serieses": [
+    {
+      "id": 2030705,
+      "exchange_ticket_name": "メンバーシップ【DOLLCHESTRA】特典 SRセレクトチケット（通常/GP PRIZEのみ）",
+      "exchange_cards": [
+        {
+          "id": 10224010,
+          "rarity": 4,
+          "name": "Vivid Phrase",
+          "description": "夕霧 綴理"
+        },
+        {
+          "id": 10224020,
+          "rarity": 4,
+          "name": "AWOKE",
+          "description": "夕霧 綴理"
+        },
+        {
+          "id": 10324010,
+          "rarity": 4,
+          "name": "AWOKE",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10224040,
+          "rarity": 4,
+          "name": "Sparkly Spot",
+          "description": "夕霧 綴理"
+        },
+        {
+          "id": 10324020,
+          "rarity": 4,
+          "name": "Sparkly Spot",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10224050,
+          "rarity": 4,
+          "name": "薫風の調べ",
+          "description": "夕霧 綴理"
+        },
+        {
+          "id": 10224060,
+          "rarity": 4,
+          "name": "Rose Garden",
+          "description": "夕霧 綴理"
+        },
+        {
+          "id": 10224080,
+          "rarity": 4,
+          "name": "雨と紫陽花に唄へば",
+          "description": "夕霧 綴理"
+        },
+        {
+          "id": 10324090,
+          "rarity": 4,
+          "name": "金魚◎花火",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10324100,
+          "rarity": 4,
+          "name": "はじける☆ブルーソーダ",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10324120,
+          "rarity": 4,
+          "name": "Take It Over",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10324130,
+          "rarity": 4,
+          "name": "Trick ＆ Cute",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10224140,
+          "rarity": 4,
+          "name": "コットン=ユートピア",
+          "description": "夕霧 綴理"
+        },
+        {
+          "id": 10324150,
+          "rarity": 4,
+          "name": "迎春 -舞-",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10224160,
+          "rarity": 4,
+          "name": "Link to the FUTURE",
+          "description": "夕霧 綴理"
+        },
+        {
+          "id": 10224190,
+          "rarity": 4,
+          "name": "節分 -妖-",
+          "description": "夕霧 綴理"
+        },
+        {
+          "id": 10324170,
+          "rarity": 4,
+          "name": "Pleasure Feather",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10424010,
+          "rarity": 4,
+          "name": "青嵐の鯉流し",
+          "description": "徒町 小鈴"
+        },
+        {
+          "id": 10224210,
+          "rarity": 4,
+          "name": "PASSION!!!!!!",
+          "description": "夕霧 綴理"
+        },
+        {
+          "id": 10324210,
+          "rarity": 4,
+          "name": "魔法少女リズミックハート",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10424030,
+          "rarity": 4,
+          "name": "魔法少女リズミックハート２",
+          "description": "徒町 小鈴"
+        },
+        {
+          "id": 10324220,
+          "rarity": 4,
+          "name": "COMPASS",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10424040,
+          "rarity": 4,
+          "name": "ブルウモーメント",
+          "description": "徒町 小鈴"
+        },
+        {
+          "id": 10324240,
+          "rarity": 4,
+          "name": "四蓮琴之虎",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10424050,
+          "rarity": 4,
+          "name": "diamondz",
+          "description": "徒町 小鈴"
+        }
+      ]
+    },
+    {
+      "id": 2030706,
+      "exchange_ticket_name": "メンバーシップ【DOLLCHESTRA】特典 URセレクトチケット（通常/GP PRIZEのみ）",
+      "exchange_cards": [
+        {
+          "id": 10225010,
+          "rarity": 5,
+          "name": "Dream Believers",
+          "description": "夕霧 綴理"
+        },
+        {
+          "id": 10325010,
+          "rarity": 5,
+          "name": "Dream Believers",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10325030,
+          "rarity": 5,
+          "name": "薫風の調べ",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10325040,
+          "rarity": 5,
+          "name": "Rose Garden",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10225040,
+          "rarity": 5,
+          "name": "ツキマカセ",
+          "description": "夕霧 綴理"
+        },
+        {
+          "id": 10325050,
+          "rarity": 5,
+          "name": "ツキマカセ",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10325060,
+          "rarity": 5,
+          "name": "雨と紫陽花に唄へば",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10225080,
+          "rarity": 5,
+          "name": "金魚◎花火",
+          "description": "夕霧 綴理"
+        },
+        {
+          "id": 10225070,
+          "rarity": 5,
+          "name": "朝顔令嬢",
+          "description": "夕霧 綴理"
+        },
+        {
+          "id": 10325070,
+          "rarity": 5,
+          "name": "朝顔令嬢",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10225090,
+          "rarity": 5,
+          "name": "はじける☆スイカソーダ",
+          "description": "夕霧 綴理"
+        },
+        {
+          "id": 10325090,
+          "rarity": 5,
+          "name": "ドルフィン〰ビーチ",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10325110,
+          "rarity": 5,
+          "name": "ゆのくにガールズ！",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10225110,
+          "rarity": 5,
+          "name": "Take It Over",
+          "description": "夕霧 綴理"
+        },
+        {
+          "id": 10325120,
+          "rarity": 5,
+          "name": "宇宙警察★うさぴょん",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10225130,
+          "rarity": 5,
+          "name": "Trick ＆ Cute",
+          "description": "夕霧 綴理"
+        },
+        {
+          "id": 10225150,
+          "rarity": 5,
+          "name": "蓮ノ空歌留多",
+          "description": "夕霧 綴理"
+        },
+        {
+          "id": 10325150,
+          "rarity": 5,
+          "name": "Link to the FUTURE",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10325170,
+          "rarity": 5,
+          "name": "蓮ノ空歌留多",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10225160,
+          "rarity": 5,
+          "name": "Colorfulness",
+          "description": "夕霧 綴理"
+        },
+        {
+          "id": 10425010,
+          "rarity": 5,
+          "name": "Dream Believers",
+          "description": "徒町 小鈴"
+        },
+        {
+          "id": 10425020,
+          "rarity": 5,
+          "name": "Sparkly Spot",
+          "description": "徒町 小鈴"
+        },
+        {
+          "id": 10325190,
+          "rarity": 5,
+          "name": "レディバグ",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10425030,
+          "rarity": 5,
+          "name": "レディバグ",
+          "description": "徒町 小鈴"
+        },
+        {
+          "id": 10225190,
+          "rarity": 5,
+          "name": "レディバグ",
+          "description": "夕霧 綴理"
+        },
+        {
+          "id": 10425060,
+          "rarity": 5,
+          "name": "Proof",
+          "description": "徒町 小鈴"
+        },
+        {
+          "id": 10225200,
+          "rarity": 5,
+          "name": "Proof",
+          "description": "夕霧 綴理"
+        },
+        {
+          "id": 10325210,
+          "rarity": 5,
+          "name": "Proof",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10325220,
+          "rarity": 5,
+          "name": "紅葉乃舞姫",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10325230,
+          "rarity": 5,
+          "name": "バアドケージ",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10325240,
+          "rarity": 5,
+          "name": "聖夜譚",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10425090,
+          "rarity": 5,
+          "name": "蓮ノ空歌留多",
+          "description": "徒町 小鈴"
+        },
+        {
+          "id": 10425150,
+          "rarity": 5,
+          "name": "アイマイメーデー",
+          "description": "徒町 小鈴"
+        },
+        {
+          "id": 10325260,
+          "rarity": 5,
+          "name": "Her-bath-rium",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10425170,
+          "rarity": 5,
+          "name": "一生に夢が咲くように",
+          "description": "徒町 小鈴"
+        },
+        {
+          "id": 10425200,
+          "rarity": 5,
+          "name": "Poupée en Lotus",
+          "description": "徒町 小鈴"
+        },
+        {
+          "id": 10425230,
+          "rarity": 5,
+          "name": "リブウト",
+          "description": "徒町 小鈴"
+        },
+        {
+          "id": 10325340,
+          "rarity": 5,
+          "name": "リブウト",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10425220,
+          "rarity": 5,
+          "name": "Jolie Mademoiselle",
+          "description": "徒町 小鈴"
+        },
+        {
+          "id": 10325350,
+          "rarity": 5,
+          "name": "拝啓、未来の君へ",
+          "description": "村野 さやか"
+        }
+      ]
+    },
+    {
+      "id": 2030707,
+      "exchange_ticket_name": "メンバーシップ【DOLLCHESTRA】特典 《LIMITED》SRセレクトチケット",
+      "exchange_cards": [
+        {
+          "id": 10224030,
+          "rarity": 4,
+          "name": "春色ニューデイズ",
+          "description": "夕霧 綴理"
+        },
+        {
+          "id": 10324030,
+          "rarity": 4,
+          "name": "春色ニューデイズ",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10324040,
+          "rarity": 4,
+          "name": "チェリー♫ピクニック",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10224070,
+          "rarity": 4,
+          "name": "Tragic Drops",
+          "description": "夕霧 綴理"
+        },
+        {
+          "id": 10324050,
+          "rarity": 4,
+          "name": "Tragic Drops",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10224090,
+          "rarity": 4,
+          "name": "アメアガリストリート",
+          "description": "夕霧 綴理"
+        },
+        {
+          "id": 10324060,
+          "rarity": 4,
+          "name": "アメアガリストリート",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10324070,
+          "rarity": 4,
+          "name": "DEEPNESS",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10324080,
+          "rarity": 4,
+          "name": "ペンギンアイス",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10224100,
+          "rarity": 4,
+          "name": "Mirage Voyage",
+          "description": "夕霧 綴理"
+        },
+        {
+          "id": 10224110,
+          "rarity": 4,
+          "name": "SPLASH!!!!",
+          "description": "夕霧 綴理"
+        },
+        {
+          "id": 10224120,
+          "rarity": 4,
+          "name": "夏めきペイン",
+          "description": "夕霧 綴理"
+        },
+        {
+          "id": 10324110,
+          "rarity": 4,
+          "name": "夏めきペイン",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10224130,
+          "rarity": 4,
+          "name": "喫茶ハスノソラ",
+          "description": "夕霧 綴理"
+        },
+        {
+          "id": 10324140,
+          "rarity": 4,
+          "name": "ツバサ・ラ・リベルテ",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10224150,
+          "rarity": 4,
+          "name": "Secret Christmas",
+          "description": "夕霧 綴理"
+        },
+        {
+          "id": 10324160,
+          "rarity": 4,
+          "name": "Eisprinzessin",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10224170,
+          "rarity": 4,
+          "name": "Eisritter",
+          "description": "夕霧 綴理"
+        },
+        {
+          "id": 10224180,
+          "rarity": 4,
+          "name": "青とシャボン",
+          "description": "夕霧 綴理"
+        },
+        {
+          "id": 10324180,
+          "rarity": 4,
+          "name": "桃節銘記",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10324190,
+          "rarity": 4,
+          "name": "抱きしめる花びら",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10324200,
+          "rarity": 4,
+          "name": "春風ブランコ",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10224200,
+          "rarity": 4,
+          "name": "365 Days",
+          "description": "夕霧 綴理"
+        },
+        {
+          "id": 10424020,
+          "rarity": 4,
+          "name": "PASSION!!!!!!",
+          "description": "徒町 小鈴"
+        },
+        {
+          "id": 10324230,
+          "rarity": 4,
+          "name": "ブルウモーメント",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10424060,
+          "rarity": 4,
+          "name": "拝啓、未来の君へ",
+          "description": "徒町 小鈴"
+        }
+      ]
+    },
+    {
+      "id": 2030708,
+      "exchange_ticket_name": "メンバーシップ【DOLLCHESTRA】特典 《LIMITED》URセレクトチケット",
+      "exchange_cards": [
+        {
+          "id": 10225020,
+          "rarity": 5,
+          "name": "スケイプゴート",
+          "description": "夕霧 綴理"
+        },
+        {
+          "id": 10325020,
+          "rarity": 5,
+          "name": "スケイプゴート",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10225030,
+          "rarity": 5,
+          "name": "チェリー♫ピクニック",
+          "description": "夕霧 綴理"
+        },
+        {
+          "id": 10225050,
+          "rarity": 5,
+          "name": "DEEPNESS",
+          "description": "夕霧 綴理"
+        },
+        {
+          "id": 10225060,
+          "rarity": 5,
+          "name": "ペンギンアイス",
+          "description": "夕霧 綴理"
+        },
+        {
+          "id": 10325080,
+          "rarity": 5,
+          "name": "Mirage Voyage",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10325100,
+          "rarity": 5,
+          "name": "SPLASH!!!!",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10225100,
+          "rarity": 5,
+          "name": "秋色カントリーロード",
+          "description": "夕霧 綴理"
+        },
+        {
+          "id": 10225120,
+          "rarity": 5,
+          "name": "革命の舞踏会",
+          "description": "夕霧 綴理"
+        },
+        {
+          "id": 10325130,
+          "rarity": 5,
+          "name": "喫茶ハスノソラ",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10225140,
+          "rarity": 5,
+          "name": "ツバサ・ラ・リベルテ",
+          "description": "夕霧 綴理"
+        },
+        {
+          "id": 10325140,
+          "rarity": 5,
+          "name": "Secret Christmas",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10325160,
+          "rarity": 5,
+          "name": "青とシャボン",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10225170,
+          "rarity": 5,
+          "name": "桃節銘記",
+          "description": "夕霧 綴理"
+        },
+        {
+          "id": 10325180,
+          "rarity": 5,
+          "name": "真実の舞踏会",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10225180,
+          "rarity": 5,
+          "name": "抱きしめる花びら",
+          "description": "夕霧 綴理"
+        },
+        {
+          "id": 10425040,
+          "rarity": 5,
+          "name": "Bloom the smile, Bloom the dream!",
+          "description": "徒町 小鈴"
+        },
+        {
+          "id": 10325200,
+          "rarity": 5,
+          "name": "織姫草紙",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10425050,
+          "rarity": 5,
+          "name": "レディバグ/麗",
+          "description": "徒町 小鈴"
+        },
+        {
+          "id": 10425070,
+          "rarity": 5,
+          "name": "Link to the FUTURE",
+          "description": "徒町 小鈴"
+        },
+        {
+          "id": 10425080,
+          "rarity": 5,
+          "name": "バアドケージ",
+          "description": "徒町 小鈴"
+        },
+        {
+          "id": 10225220,
+          "rarity": 5,
+          "name": "バアドケージ",
+          "description": "夕霧 綴理"
+        },
+        {
+          "id": 10225240,
+          "rarity": 5,
+          "name": "KEY of Like！",
+          "description": "夕霧 綴理"
+        },
+        {
+          "id": 10225250,
+          "rarity": 5,
+          "name": "AURORA FLOWER",
+          "description": "夕霧 綴理"
+        },
+        {
+          "id": 10325250,
+          "rarity": 5,
+          "name": "AURORA FLOWER",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10425100,
+          "rarity": 5,
+          "name": "AURORA FLOWER",
+          "description": "徒町 小鈴"
+        },
+        {
+          "id": 10425110,
+          "rarity": 5,
+          "name": "COMPASS",
+          "description": "徒町 小鈴"
+        },
+        {
+          "id": 10225260,
+          "rarity": 5,
+          "name": "COMPASS",
+          "description": "夕霧 綴理"
+        },
+        {
+          "id": 10225270,
+          "rarity": 5,
+          "name": "いつでも、いつまでも",
+          "description": "夕霧 綴理"
+        },
+        {
+          "id": 10225210,
+          "rarity": 5,
+          "name": "福音の銀河へ",
+          "description": "夕霧 綴理"
+        },
+        {
+          "id": 10425130,
+          "rarity": 5,
+          "name": "Her-bath-rium",
+          "description": "徒町 小鈴"
+        },
+        {
+          "id": 10325270,
+          "rarity": 5,
+          "name": "アンペア",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10425140,
+          "rarity": 5,
+          "name": "アンペア",
+          "description": "徒町 小鈴"
+        },
+        {
+          "id": 10325280,
+          "rarity": 5,
+          "name": "アイドゥーミー！",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10325290,
+          "rarity": 5,
+          "name": "太陽であれ！",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10425160,
+          "rarity": 5,
+          "name": "太陽であれ！",
+          "description": "徒町 小鈴"
+        },
+        {
+          "id": 10425120,
+          "rarity": 5,
+          "name": "探求の舞踏会",
+          "description": "徒町 小鈴"
+        },
+        {
+          "id": 10425180,
+          "rarity": 5,
+          "name": "はじまりの羽音",
+          "description": "徒町 小鈴"
+        },
+        {
+          "id": 10325310,
+          "rarity": 5,
+          "name": "はじまりの羽音",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10425190,
+          "rarity": 5,
+          "name": "ガランドFlash",
+          "description": "徒町 小鈴"
+        },
+        {
+          "id": 10325320,
+          "rarity": 5,
+          "name": "ガランドFlash",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10325330,
+          "rarity": 5,
+          "name": "雪舞う空と二秒の永遠",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10325300,
+          "rarity": 5,
+          "name": "醒悟の地平から",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10425240,
+          "rarity": 5,
+          "name": "アイシイ",
+          "description": "徒町 小鈴"
+        },
+        {
+          "id": 10325360,
+          "rarity": 5,
+          "name": "アイシイ",
+          "description": "村野 さやか"
+        },
+        {
+          "id": 10325370,
+          "rarity": 5,
+          "name": "今、過去、未来の三原色",
+          "description": "村野 さやか"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,279 @@
+{
+  "select_ticket_list": [
+    {
+      "exchange_ticket_name": "【2周年記念】《LIMITED》SRセレクトチケット",
+      "cards": [
+        {
+          "rarity": "SR",
+          "name": "春色ニューデイズ",
+          "description": "村野さやか"
+        },
+        {
+          "rarity": "SR",
+          "name": "春色ニューデイズ",
+          "description": "夕霧綴理"
+        },
+        {
+          "rarity": "SR",
+          "name": "謳歌爛漫",
+          "description": "日野下花帆"
+        },
+        {
+          "rarity": "SR",
+          "name": "謳歌爛漫",
+          "description": "乙宗梢"
+        },
+        {
+          "rarity": "SR",
+          "name": "Rose Garden",
+          "description": "乙宗梢"
+        },
+        {
+          "rarity": "SR",
+          "name": "チェリー♫ピクニック",
+          "description": "日野下花帆"
+        },
+        {
+          "rarity": "SR",
+          "name": "チェリー♫ピクニック",
+          "description": "村野さやか"
+        },
+        {
+          "rarity": "SR",
+          "name": "Tragic Drops",
+          "description": "村野さやか"
+        },
+        {
+          "rarity": "SR",
+          "name": "Tragic Drops",
+          "description": "夕霧綴理"
+        },
+        {
+          "rarity": "SR",
+          "name": "アメアガリストリート",
+          "description": "日野下花帆"
+        },
+        {
+          "rarity": "SR",
+          "name": "アメアガリストリート",
+          "description": "乙宗梢"
+        },
+        {
+          "rarity": "SR",
+          "name": "アメアガリストリート",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "SR",
+          "name": "アメアガリストリート",
+          "description": "夕霧 綴理"
+        },
+        {
+          "rarity": "SR",
+          "name": "DEEPNESS",
+          "description": "日野下 花帆"
+        },
+        {
+          "rarity": "SR",
+          "name": "DEEPNESS",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "SR",
+          "name": "ペンギンアイス",
+          "description": "乙宗 梢"
+        },
+        {
+          "rarity": "SR",
+          "name": "ペンギンアイス",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "SR",
+          "name": "眩耀夜行",
+          "description": "乙宗 梢"
+        },
+        {
+          "rarity": "SR",
+          "name": "Mirage Voyage",
+          "description": "夕霧 綴理"
+        },
+        {
+          "rarity": "SR",
+          "name": "にゅーかまー！",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "rarity": "SR",
+          "name": "SPLASH!!!!",
+          "description": "乙宗 梢"
+        },
+        {
+          "rarity": "SR",
+          "name": "SPLASH!!!!",
+          "description": "夕霧 綴理"
+        },
+        {
+          "rarity": "SR",
+          "name": "夏めきペイン",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "SR",
+          "name": "夏めきペイン",
+          "description": "夕霧 綴理"
+        },
+        {
+          "rarity": "SR",
+          "name": "素顔のピクセル",
+          "description": "日野下 花帆"
+        },
+        {
+          "rarity": "SR",
+          "name": "素顔のピクセル",
+          "description": "乙宗 梢"
+        },
+        {
+          "rarity": "SR",
+          "name": "Trick ＆ Cute",
+          "description": "乙宗 梢"
+        },
+        {
+          "rarity": "SR",
+          "name": "Trick ＆ Cute",
+          "description": "藤島 慈"
+        },
+        {
+          "rarity": "SR",
+          "name": "喫茶ハスノソラ",
+          "description": "夕霧 綴理"
+        },
+        {
+          "rarity": "SR",
+          "name": "喫茶ハスノソラ",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "rarity": "SR",
+          "name": "ツバサ・ラ・リベルテ",
+          "description": "日野下 花帆"
+        },
+        {
+          "rarity": "SR",
+          "name": "ツバサ・ラ・リベルテ",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "SR",
+          "name": "冬のおくりもの",
+          "description": "日野下 花帆"
+        },
+        {
+          "rarity": "SR",
+          "name": "冬のおくりもの",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "rarity": "SR",
+          "name": "Secret Christmas",
+          "description": "夕霧 綴理"
+        },
+        {
+          "rarity": "SR",
+          "name": "Secret Christmas",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "rarity": "SR",
+          "name": "Link to the FUTURE",
+          "description": "乙宗 梢"
+        },
+        {
+          "rarity": "SR",
+          "name": "Link to the FUTURE",
+          "description": "藤島 慈"
+        },
+        {
+          "rarity": "SR",
+          "name": "Eisprinzessin",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "SR",
+          "name": "Eisritter",
+          "description": "夕霧 綴理"
+        },
+        {
+          "rarity": "SR",
+          "name": "Special Thanks",
+          "description": "乙宗 梢"
+        },
+        {
+          "rarity": "SR",
+          "name": "青とシャボン",
+          "description": "夕霧 綴理"
+        },
+        {
+          "rarity": "SR",
+          "name": "ハッピー至上主義！",
+          "description": "日野下 花帆"
+        },
+        {
+          "rarity": "SR",
+          "name": "Pleasure Feather",
+          "description": "乙宗 梢"
+        },
+        {
+          "rarity": "SR",
+          "name": "桃節銘記",
+          "description": "日野下 花帆"
+        },
+        {
+          "rarity": "SR",
+          "name": "桃節銘記",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "SR",
+          "name": "抱きしめる花びら",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "SR",
+          "name": "抱きしめる花びら",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "rarity": "SR",
+          "name": "春風ブランコ",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "SR",
+          "name": "365 Days",
+          "description": "夕霧 綴理"
+        },
+        {
+          "rarity": "SR",
+          "name": "Bloom the smile, Bloom the dream!",
+          "description": "安養寺 姫芽"
+        },
+        {
+          "rarity": "SR",
+          "name": "PASSION!!!!!!",
+          "description": "徒町 小鈴"
+        },
+        {
+          "rarity": "SR",
+          "name": "ハナムスビ",
+          "description": "乙宗 梢"
+        },
+        {
+          "rarity": "SR",
+          "name": "全方位キュン♡",
+          "description": "大沢 瑠璃乃"
+        }
+      ]
+    }
+  ]
+}

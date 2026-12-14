@@ -1,0 +1,209 @@
+{
+  "select_ticket_list": [
+    {
+      "exchange_ticket_name": "メンバーシップ【DOLLCHESTRA】特典 URセレクトチケット（通常/GP PRIZEのみ）",
+      "cards": [
+        {
+          "rarity": "UR",
+          "name": "Dream Believers",
+          "description": "夕霧綴理"
+        },
+        {
+          "rarity": "UR",
+          "name": "Dream Believers",
+          "description": "村野さやか"
+        },
+        {
+          "rarity": "UR",
+          "name": "薫風の調べ",
+          "description": "村野さやか"
+        },
+        {
+          "rarity": "UR",
+          "name": "Rose Garden",
+          "description": "村野さやか"
+        },
+        {
+          "rarity": "UR",
+          "name": "ツキマカセ",
+          "description": "夕霧綴理"
+        },
+        {
+          "rarity": "UR",
+          "name": "ツキマカセ",
+          "description": "村野さやか"
+        },
+        {
+          "rarity": "UR",
+          "name": "雨と紫陽花に唄へば",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "UR",
+          "name": "金魚◎花火",
+          "description": "夕霧 綴理"
+        },
+        {
+          "rarity": "UR",
+          "name": "朝顔令嬢",
+          "description": "夕霧 綴理"
+        },
+        {
+          "rarity": "UR",
+          "name": "朝顔令嬢",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "UR",
+          "name": "はじける☆スイカソーダ",
+          "description": "夕霧 綴理"
+        },
+        {
+          "rarity": "UR",
+          "name": "ドルフィン〰ビーチ",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "UR",
+          "name": "ゆのくにガールズ！",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "UR",
+          "name": "Take It Over",
+          "description": "夕霧 綴理"
+        },
+        {
+          "rarity": "UR",
+          "name": "宇宙警察★うさぴょん",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "UR",
+          "name": "Trick ＆ Cute",
+          "description": "夕霧 綴理"
+        },
+        {
+          "rarity": "UR",
+          "name": "蓮ノ空歌留多",
+          "description": "夕霧 綴理"
+        },
+        {
+          "rarity": "UR",
+          "name": "Link to the FUTURE",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "UR",
+          "name": "蓮ノ空歌留多",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "UR",
+          "name": "Colorfulness",
+          "description": "夕霧 綴理"
+        },
+        {
+          "rarity": "UR",
+          "name": "Dream Believers",
+          "description": "徒町 小鈴"
+        },
+        {
+          "rarity": "UR",
+          "name": "Sparkly Spot",
+          "description": "徒町 小鈴"
+        },
+        {
+          "rarity": "UR",
+          "name": "レディバグ",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "UR",
+          "name": "レディバグ",
+          "description": "徒町 小鈴"
+        },
+        {
+          "rarity": "UR",
+          "name": "レディバグ",
+          "description": "夕霧 綴理"
+        },
+        {
+          "rarity": "UR",
+          "name": "Proof",
+          "description": "徒町 小鈴"
+        },
+        {
+          "rarity": "UR",
+          "name": "Proof",
+          "description": "夕霧 綴理"
+        },
+        {
+          "rarity": "UR",
+          "name": "Proof",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "UR",
+          "name": "紅葉乃舞姫",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "UR",
+          "name": "バアドケージ",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "UR",
+          "name": "聖夜譚",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "UR",
+          "name": "蓮ノ空歌留多",
+          "description": "徒町 小鈴"
+        },
+        {
+          "rarity": "UR",
+          "name": "アイマイメーデー",
+          "description": "徒町 小鈴"
+        },
+        {
+          "rarity": "UR",
+          "name": "Her-bath-rium",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "UR",
+          "name": "一生に夢が咲くように",
+          "description": "徒町 小鈴"
+        },
+        {
+          "rarity": "UR",
+          "name": "Poupée en Lotus",
+          "description": "徒町 小鈴"
+        },
+        {
+          "rarity": "UR",
+          "name": "リブウト",
+          "description": "徒町 小鈴"
+        },
+        {
+          "rarity": "UR",
+          "name": "リブウト",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "UR",
+          "name": "Jolie Mademoiselle",
+          "description": "徒町 小鈴"
+        },
+        {
+          "rarity": "UR",
+          "name": "拝啓、未来の君へ",
+          "description": "村野 さやか"
+        }
+      ]
+    }
+  ]
+}

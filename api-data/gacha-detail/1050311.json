@@ -1,0 +1,1002 @@
+{
+  "title": "2024 BIRTHDAY LIMITED COLLECTION -Ginko-",
+  "giftless": false,
+  "paidlimited": false,
+  "notice": "{\"mainTitle\":\"\",\"mainMessages\":[],\"noteTitle\":\"諸注意\",\"noteMessages\":[\"・期間および内容は予告なく変更される場合があります。\",\"・ガチャより獲得できる「引き換えPt.」は「2024 BIRTHDAY LIMITED COLLECTION -Ginko-」でのみ使用できます。\",\"・表示されている提供割合は、\",\"　表示上小数点第3位以下を切り捨てしているため、\",\"　すべてを合算しても100%にならない場合があります。\",\"・ガチャは1回ごとに提供割合に基づいて抽選を行います。\",\"　そのため、提供割合1%のカードが100回中1回必ず獲得できるわけではありません。\",\"・ガチャで出現するカードの提供割合は、カードによって異なります。\",\"・本ガチャで既に所持しているカードが排出された場合、\",\"　そのカードは自動的に「ペタルコイン」と「同カードの解放Pt.」に変換されます。\",\"　そのため、同じカードを重複して獲得することはできません。\",\"・通信状況やガチャを引くタイミングによっては、\",\"　表示が乱れたりエラーとなったりする場合がありますが、\",\"　SIsCaが消費されていればカードの獲得は正常に完了しています。\",\"・1日1回限定の割引ガチャは、有償SIsCaでのみ引くことができます。\",\"・1日1回限定の割引ガチャは、毎日「04:00」にリセットされます。\"],\"guaranteeMessages\":[\"ガチャを引き、カードを1枚獲得するごとに、「引き換えPt.」を「1pt」獲得できます。\",\"既に所持しているカードを獲得した場合も、引き換えPt.を獲得できます。\",\"引き換えPt.の有効期限は「2024 BIRTHDAY LIMITED COLLECTION -Ginko-」の開催期間中までとなりますので、ご注意ください。\",\"有効期限を過ぎると、引き換えPt.「1pt」あたりペタルコイン「1枚」に変換されます。\"],\"limitBreakMessages\":[\"既に所持しているカードが排出されることもあります。\",\"既に所持しているカードが排出された場合は、「解放Pt.」と「ペタルコイン」が獲得できます。\",\"それぞれ、所持数上限に達している場合には獲得できません。\",\"※カードごとの解放 Pt.の所持数上限: 9,999\",\"※ペタルコインの所持数上限:999,999,999\"],\"giftBonusMessages\":[\"「2024 BIRTHDAY LIMITED COLLECTION -Ginko-」ガチャを引くと、引いたカードの枚数と同じ数だけギフトボーナスの抽選が行われます。\",\"獲得したギフトはWith×MEETSやFes×LIVEで使用できます。\",\"所持数上限に達している場合には獲得できません。\",\"※ギフトごとの所持数上限：9,999\"]}",
+  "rates": [
+    {
+      "min": 1,
+      "max": 9,
+      "rarities": [
+        {
+          "name": "BR",
+          "odds": 300000
+        },
+        {
+          "name": "SR",
+          "odds": 1800000
+        },
+        {
+          "name": "R",
+          "odds": 7900000
+        }
+      ],
+      "cards": [
+        {
+          "rarity": "BR",
+          "name": "16th Birthday",
+          "description": "百生 吟子",
+          "pickup": true,
+          "limited": "birthday",
+          "odds": 300000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "水彩世界",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 28125,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "Grace Phrase",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 28125,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "AWOKE",
+          "description": "村野 さやか",
+          "pickup": false,
+          "limited": null,
+          "odds": 28125,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "Vivid Phrase",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": null,
+          "odds": 28125,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "R's One Day",
+          "description": "大沢 瑠璃乃",
+          "pickup": false,
+          "limited": null,
+          "odds": 28125,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "M's One Day",
+          "description": "藤島 慈",
+          "pickup": false,
+          "limited": null,
+          "odds": 28125,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "Reflection in the mirror",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 28125,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "水彩世界",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 28125,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "Sparkly Spot",
+          "description": "村野 さやか",
+          "pickup": false,
+          "limited": null,
+          "odds": 28125,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "AWOKE",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": null,
+          "odds": 28125,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "@いっつぁどりーみんわーるど！",
+          "description": "大沢 瑠璃乃",
+          "pickup": false,
+          "limited": null,
+          "odds": 28125,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "@いっつぁどりーみんわーるど！",
+          "description": "藤島 慈",
+          "pickup": false,
+          "limited": null,
+          "odds": 28125,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "Sparkly Spot",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": null,
+          "odds": 28125,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "薫風の調べ",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 28125,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "薫風の調べ",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": null,
+          "odds": 28125,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "朝顔令嬢",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 28125,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "朝顔令嬢",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 28125,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "はじける☆オレンジソーダ",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 28125,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "はじける☆ブルーソーダ",
+          "description": "村野 さやか",
+          "pickup": false,
+          "limited": null,
+          "odds": 28125,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "世界中を夢中に",
+          "description": "大沢 瑠璃乃",
+          "pickup": false,
+          "limited": null,
+          "odds": 28125,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "世界中を夢中に",
+          "description": "藤島 慈",
+          "pickup": false,
+          "limited": null,
+          "odds": 28125,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "ゆのくにガールズ！",
+          "description": "大沢 瑠璃乃",
+          "pickup": false,
+          "limited": null,
+          "odds": 28125,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "ゆのくにガールズ！",
+          "description": "藤島 慈",
+          "pickup": false,
+          "limited": null,
+          "odds": 28125,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "宇宙演舞☆うさぴょん",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 28125,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "宇宙演舞☆うさぴょん",
+          "description": "藤島 慈",
+          "pickup": false,
+          "limited": null,
+          "odds": 28125,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "コットン=ユートピア",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": null,
+          "odds": 28125,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "コットン=ユートピア",
+          "description": "藤島 慈",
+          "pickup": false,
+          "limited": null,
+          "odds": 28125,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "迎春 -食-",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 28125,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "迎春 -舞-",
+          "description": "村野 さやか",
+          "pickup": false,
+          "limited": null,
+          "odds": 28125,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "節分 -妖-",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": null,
+          "odds": 28125,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "節分 -艶-",
+          "description": "藤島 慈",
+          "pickup": false,
+          "limited": null,
+          "odds": 28125,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "アオクハルカ",
+          "description": "百生 吟子",
+          "pickup": true,
+          "limited": null,
+          "odds": 450000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "月夜見海月",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 28125,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "聖夜譚",
+          "description": "百生 吟子",
+          "pickup": true,
+          "limited": null,
+          "odds": 450000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "オーロラスカイ",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 263333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "オーロラスカイ",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 263333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "オーロラスカイ",
+          "description": "村野 さやか",
+          "pickup": false,
+          "limited": null,
+          "odds": 263333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "オーロラスカイ",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": null,
+          "odds": 263333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "オーロラスカイ",
+          "description": "大沢 瑠璃乃",
+          "pickup": false,
+          "limited": null,
+          "odds": 263333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "オーロラスカイ",
+          "description": "藤島 慈",
+          "pickup": false,
+          "limited": null,
+          "odds": 263333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "華紺青",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 263333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "華紺青",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 263333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "華紺青",
+          "description": "村野 さやか",
+          "pickup": false,
+          "limited": null,
+          "odds": 263333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "華紺青",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": null,
+          "odds": 263333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "華紺青",
+          "description": "大沢 瑠璃乃",
+          "pickup": false,
+          "limited": null,
+          "odds": 263333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "華紺青",
+          "description": "藤島 慈",
+          "pickup": false,
+          "limited": null,
+          "odds": 263333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "レインボーシフォン",
+          "description": "百生 吟子",
+          "pickup": false,
+          "limited": null,
+          "odds": 263333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "レインボーシフォン",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 263333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "レインボーシフォン",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 263333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "レインボーシフォン",
+          "description": "徒町 小鈴",
+          "pickup": false,
+          "limited": null,
+          "odds": 263333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "レインボーシフォン",
+          "description": "村野 さやか",
+          "pickup": false,
+          "limited": null,
+          "odds": 263333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "レインボーシフォン",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": null,
+          "odds": 263333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "レインボーシフォン",
+          "description": "安養寺 姫芽",
+          "pickup": false,
+          "limited": null,
+          "odds": 263333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "レインボーシフォン",
+          "description": "大沢 瑠璃乃",
+          "pickup": false,
+          "limited": null,
+          "odds": 263333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "レインボーシフォン",
+          "description": "藤島 慈",
+          "pickup": false,
+          "limited": null,
+          "odds": 263334,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "室咲格子",
+          "description": "百生 吟子",
+          "pickup": false,
+          "limited": null,
+          "odds": 263334,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "室咲格子",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 263334,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "室咲格子",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 263334,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "室咲格子",
+          "description": "徒町 小鈴",
+          "pickup": false,
+          "limited": null,
+          "odds": 263334,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "室咲格子",
+          "description": "村野 さやか",
+          "pickup": false,
+          "limited": null,
+          "odds": 263334,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "室咲格子",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": null,
+          "odds": 263334,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "室咲格子",
+          "description": "安養寺 姫芽",
+          "pickup": false,
+          "limited": null,
+          "odds": 263334,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "室咲格子",
+          "description": "大沢 瑠璃乃",
+          "pickup": false,
+          "limited": null,
+          "odds": 263334,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "室咲格子",
+          "description": "藤島 慈",
+          "pickup": false,
+          "limited": null,
+          "odds": 263334,
+          "IsParallel": false
+        }
+      ],
+      "items": [
+        {
+          "rank": 1,
+          "name": "ツルカメマグカップ",
+          "quantity": 1,
+          "odds": 100000
+        },
+        {
+          "rank": 2,
+          "name": "深煎りコーヒー豆",
+          "quantity": 5,
+          "odds": 300000
+        },
+        {
+          "rank": 3,
+          "name": "深煎りコーヒー豆",
+          "quantity": 3,
+          "odds": 500000
+        },
+        {
+          "rank": 4,
+          "name": "和柄の巾着",
+          "quantity": 3,
+          "odds": 900000
+        },
+        {
+          "rank": 5,
+          "name": "和柄の巾着",
+          "quantity": 2,
+          "odds": 2200000
+        },
+        {
+          "rank": 6,
+          "name": "抹茶わらび餅",
+          "quantity": 5,
+          "odds": 6000000
+        }
+      ]
+    },
+    {
+      "min": 10,
+      "max": 10,
+      "rarities": [
+        {
+          "name": "BR",
+          "odds": 300000
+        },
+        {
+          "name": "SR",
+          "odds": 9700000
+        }
+      ],
+      "cards": [
+        {
+          "rarity": "BR",
+          "name": "16th Birthday",
+          "description": "百生 吟子",
+          "pickup": true,
+          "limited": "birthday",
+          "odds": 300000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "水彩世界",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 151562,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "Grace Phrase",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 151562,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "AWOKE",
+          "description": "村野 さやか",
+          "pickup": false,
+          "limited": null,
+          "odds": 151562,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "Vivid Phrase",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": null,
+          "odds": 151562,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "R's One Day",
+          "description": "大沢 瑠璃乃",
+          "pickup": false,
+          "limited": null,
+          "odds": 151562,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "M's One Day",
+          "description": "藤島 慈",
+          "pickup": false,
+          "limited": null,
+          "odds": 151562,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "Reflection in the mirror",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 151562,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "水彩世界",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 151562,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "Sparkly Spot",
+          "description": "村野 さやか",
+          "pickup": false,
+          "limited": null,
+          "odds": 151562,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "AWOKE",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": null,
+          "odds": 151562,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "@いっつぁどりーみんわーるど！",
+          "description": "大沢 瑠璃乃",
+          "pickup": false,
+          "limited": null,
+          "odds": 151562,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "@いっつぁどりーみんわーるど！",
+          "description": "藤島 慈",
+          "pickup": false,
+          "limited": null,
+          "odds": 151562,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "Sparkly Spot",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": null,
+          "odds": 151562,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "薫風の調べ",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 151562,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "薫風の調べ",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": null,
+          "odds": 151562,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "朝顔令嬢",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 151562,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "朝顔令嬢",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 151563,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "はじける☆オレンジソーダ",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 151563,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "はじける☆ブルーソーダ",
+          "description": "村野 さやか",
+          "pickup": false,
+          "limited": null,
+          "odds": 151563,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "世界中を夢中に",
+          "description": "大沢 瑠璃乃",
+          "pickup": false,
+          "limited": null,
+          "odds": 151563,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "世界中を夢中に",
+          "description": "藤島 慈",
+          "pickup": false,
+          "limited": null,
+          "odds": 151563,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "ゆのくにガールズ！",
+          "description": "大沢 瑠璃乃",
+          "pickup": false,
+          "limited": null,
+          "odds": 151563,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "ゆのくにガールズ！",
+          "description": "藤島 慈",
+          "pickup": false,
+          "limited": null,
+          "odds": 151563,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "宇宙演舞☆うさぴょん",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 151563,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "宇宙演舞☆うさぴょん",
+          "description": "藤島 慈",
+          "pickup": false,
+          "limited": null,
+          "odds": 151563,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "コットン=ユートピア",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": null,
+          "odds": 151563,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "コットン=ユートピア",
+          "description": "藤島 慈",
+          "pickup": false,
+          "limited": null,
+          "odds": 151563,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "迎春 -食-",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 151563,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "迎春 -舞-",
+          "description": "村野 さやか",
+          "pickup": false,
+          "limited": null,
+          "odds": 151563,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "節分 -妖-",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": null,
+          "odds": 151563,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "節分 -艶-",
+          "description": "藤島 慈",
+          "pickup": false,
+          "limited": null,
+          "odds": 151563,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "アオクハルカ",
+          "description": "百生 吟子",
+          "pickup": true,
+          "limited": null,
+          "odds": 2425000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "月夜見海月",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 151563,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "聖夜譚",
+          "description": "百生 吟子",
+          "pickup": true,
+          "limited": null,
+          "odds": 2425000,
+          "IsParallel": false
+        }
+      ],
+      "items": [
+        {
+          "rank": 1,
+          "name": "ツルカメマグカップ",
+          "quantity": 1,
+          "odds": 100000
+        },
+        {
+          "rank": 2,
+          "name": "深煎りコーヒー豆",
+          "quantity": 5,
+          "odds": 300000
+        },
+        {
+          "rank": 3,
+          "name": "深煎りコーヒー豆",
+          "quantity": 3,
+          "odds": 9600000
+        }
+      ]
+    }
+  ]
+}

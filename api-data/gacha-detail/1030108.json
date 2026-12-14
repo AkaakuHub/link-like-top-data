@@ -1,0 +1,930 @@
+{
+  "title": "2023 SUMMER LIMITED COLLECTION VOL.4",
+  "giftless": false,
+  "paidlimited": false,
+  "notice": "",
+  "rates": [
+    {
+      "min": 1,
+      "max": 9,
+      "rarities": [
+        {
+          "name": "UR",
+          "odds": 300000
+        },
+        {
+          "name": "SR",
+          "odds": 1800000
+        },
+        {
+          "name": "R",
+          "odds": 7900000
+        }
+      ],
+      "cards": [
+        {
+          "rarity": "UR",
+          "name": "Dream Believers",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 10000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "Dream Believers",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 10000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "Dream Believers",
+          "description": "村野 さやか",
+          "pickup": false,
+          "limited": null,
+          "odds": 10000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "Dream Believers",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": null,
+          "odds": 10000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "Dream Believers",
+          "description": "大沢 瑠璃乃",
+          "pickup": false,
+          "limited": null,
+          "odds": 10000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "Dream Believers",
+          "description": "藤島 慈",
+          "pickup": false,
+          "limited": null,
+          "odds": 10000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "Reflection in the mirror",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 10000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "薫風の調べ",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 10000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "薫風の調べ",
+          "description": "村野 さやか",
+          "pickup": false,
+          "limited": null,
+          "odds": 10000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "ツキマカセ",
+          "description": "村野 さやか",
+          "pickup": false,
+          "limited": null,
+          "odds": 10000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "ツキマカセ",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": null,
+          "odds": 10000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "フォーチュンムービー",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 10000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "フォーチュンムービー",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 10000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "DEEPNESS",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": "summer",
+          "odds": 10000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "DEEPNESS",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": "summer",
+          "odds": 10000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "ペンギンアイス",
+          "description": "日野下 花帆",
+          "pickup": true,
+          "limited": "summer",
+          "odds": 75000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "ペンギンアイス",
+          "description": "夕霧 綴理",
+          "pickup": true,
+          "limited": "summer",
+          "odds": 75000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "水彩世界",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 42857,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "Grace Phrase",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 42857,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "AWOKE",
+          "description": "村野 さやか",
+          "pickup": false,
+          "limited": null,
+          "odds": 42857,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "Vivid Phrase",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": null,
+          "odds": 42857,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "R's One Day",
+          "description": "大沢 瑠璃乃",
+          "pickup": false,
+          "limited": null,
+          "odds": 42857,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "M's One Day",
+          "description": "藤島 慈",
+          "pickup": false,
+          "limited": null,
+          "odds": 42857,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "Reflection in the mirror",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 42857,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "水彩世界",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 42857,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "Sparkly Spot",
+          "description": "村野 さやか",
+          "pickup": false,
+          "limited": null,
+          "odds": 42857,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "AWOKE",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": null,
+          "odds": 42857,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "@いっつぁどりーみんわーるど！",
+          "description": "大沢 瑠璃乃",
+          "pickup": false,
+          "limited": null,
+          "odds": 42857,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "@いっつぁどりーみんわーるど！",
+          "description": "藤島 慈",
+          "pickup": false,
+          "limited": null,
+          "odds": 42857,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "Sparkly Spot",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": null,
+          "odds": 42857,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "薫風の調べ",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 42857,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "薫風の調べ",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": null,
+          "odds": 42857,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "アメアガリストリート",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": "summer",
+          "odds": 42857,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "アメアガリストリート",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": "summer",
+          "odds": 42857,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "アメアガリストリート",
+          "description": "村野 さやか",
+          "pickup": false,
+          "limited": "summer",
+          "odds": 42857,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "アメアガリストリート",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": "summer",
+          "odds": 42858,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "DEEPNESS",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": "summer",
+          "odds": 42858,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "DEEPNESS",
+          "description": "村野 さやか",
+          "pickup": false,
+          "limited": "summer",
+          "odds": 42858,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "ペンギンアイス",
+          "description": "乙宗 梢",
+          "pickup": true,
+          "limited": "summer",
+          "odds": 450000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "ペンギンアイス",
+          "description": "村野 さやか",
+          "pickup": true,
+          "limited": "summer",
+          "odds": 450000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "オーロラスカイ",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 658333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "オーロラスカイ",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 658333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "オーロラスカイ",
+          "description": "村野 さやか",
+          "pickup": false,
+          "limited": null,
+          "odds": 658333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "オーロラスカイ",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": null,
+          "odds": 658333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "オーロラスカイ",
+          "description": "大沢 瑠璃乃",
+          "pickup": false,
+          "limited": null,
+          "odds": 658333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "オーロラスカイ",
+          "description": "藤島 慈",
+          "pickup": false,
+          "limited": null,
+          "odds": 658333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "華紺青",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 658333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "華紺青",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 658333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "華紺青",
+          "description": "村野 さやか",
+          "pickup": false,
+          "limited": null,
+          "odds": 658334,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "華紺青",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": null,
+          "odds": 658334,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "華紺青",
+          "description": "大沢 瑠璃乃",
+          "pickup": false,
+          "limited": null,
+          "odds": 658334,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "華紺青",
+          "description": "藤島 慈",
+          "pickup": false,
+          "limited": null,
+          "odds": 658334,
+          "IsParallel": false
+        }
+      ],
+      "items": [
+        {
+          "rank": 1,
+          "name": "カラフルキャンディポット",
+          "quantity": 1,
+          "odds": 100000
+        },
+        {
+          "rank": 2,
+          "name": "チョコケーキ",
+          "quantity": 5,
+          "odds": 300000
+        },
+        {
+          "rank": 3,
+          "name": "チョコケーキ",
+          "quantity": 3,
+          "odds": 500000
+        },
+        {
+          "rank": 4,
+          "name": "花柄のシャーペン",
+          "quantity": 3,
+          "odds": 900000
+        },
+        {
+          "rank": 5,
+          "name": "花柄のシャーペン",
+          "quantity": 2,
+          "odds": 2200000
+        },
+        {
+          "rank": 6,
+          "name": "クチバシの知恵の輪",
+          "quantity": 5,
+          "odds": 6000000
+        }
+      ]
+    },
+    {
+      "min": 10,
+      "max": 10,
+      "rarities": [
+        {
+          "name": "UR",
+          "odds": 300000
+        },
+        {
+          "name": "SR",
+          "odds": 9700000
+        }
+      ],
+      "cards": [
+        {
+          "rarity": "UR",
+          "name": "Dream Believers",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 10000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "Dream Believers",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 10000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "Dream Believers",
+          "description": "村野 さやか",
+          "pickup": false,
+          "limited": null,
+          "odds": 10000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "Dream Believers",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": null,
+          "odds": 10000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "Dream Believers",
+          "description": "大沢 瑠璃乃",
+          "pickup": false,
+          "limited": null,
+          "odds": 10000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "Dream Believers",
+          "description": "藤島 慈",
+          "pickup": false,
+          "limited": null,
+          "odds": 10000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "Reflection in the mirror",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 10000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "薫風の調べ",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 10000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "薫風の調べ",
+          "description": "村野 さやか",
+          "pickup": false,
+          "limited": null,
+          "odds": 10000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "ツキマカセ",
+          "description": "村野 さやか",
+          "pickup": false,
+          "limited": null,
+          "odds": 10000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "ツキマカセ",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": null,
+          "odds": 10000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "フォーチュンムービー",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 10000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "フォーチュンムービー",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 10000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "DEEPNESS",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": "summer",
+          "odds": 10000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "DEEPNESS",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": "summer",
+          "odds": 10000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "ペンギンアイス",
+          "description": "日野下 花帆",
+          "pickup": true,
+          "limited": "summer",
+          "odds": 75000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "ペンギンアイス",
+          "description": "夕霧 綴理",
+          "pickup": true,
+          "limited": "summer",
+          "odds": 75000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "水彩世界",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 229761,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "Grace Phrase",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 229761,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "AWOKE",
+          "description": "村野 さやか",
+          "pickup": false,
+          "limited": null,
+          "odds": 229762,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "Vivid Phrase",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": null,
+          "odds": 229762,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "R's One Day",
+          "description": "大沢 瑠璃乃",
+          "pickup": false,
+          "limited": null,
+          "odds": 229762,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "M's One Day",
+          "description": "藤島 慈",
+          "pickup": false,
+          "limited": null,
+          "odds": 229762,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "Reflection in the mirror",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 229762,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "水彩世界",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 229762,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "Sparkly Spot",
+          "description": "村野 さやか",
+          "pickup": false,
+          "limited": null,
+          "odds": 229762,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "AWOKE",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": null,
+          "odds": 229762,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "@いっつぁどりーみんわーるど！",
+          "description": "大沢 瑠璃乃",
+          "pickup": false,
+          "limited": null,
+          "odds": 229762,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "@いっつぁどりーみんわーるど！",
+          "description": "藤島 慈",
+          "pickup": false,
+          "limited": null,
+          "odds": 229762,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "Sparkly Spot",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": null,
+          "odds": 229762,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "薫風の調べ",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 229762,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "薫風の調べ",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": null,
+          "odds": 229762,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "アメアガリストリート",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": "summer",
+          "odds": 229762,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "アメアガリストリート",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": "summer",
+          "odds": 229762,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "アメアガリストリート",
+          "description": "村野 さやか",
+          "pickup": false,
+          "limited": "summer",
+          "odds": 229762,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "アメアガリストリート",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": "summer",
+          "odds": 229762,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "DEEPNESS",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": "summer",
+          "odds": 229762,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "DEEPNESS",
+          "description": "村野 さやか",
+          "pickup": false,
+          "limited": "summer",
+          "odds": 229762,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "ペンギンアイス",
+          "description": "乙宗 梢",
+          "pickup": true,
+          "limited": "summer",
+          "odds": 2437500,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "ペンギンアイス",
+          "description": "村野 さやか",
+          "pickup": true,
+          "limited": "summer",
+          "odds": 2437500,
+          "IsParallel": false
+        }
+      ],
+      "items": [
+        {
+          "rank": 1,
+          "name": "カラフルキャンディポット",
+          "quantity": 1,
+          "odds": 100000
+        },
+        {
+          "rank": 2,
+          "name": "チョコケーキ",
+          "quantity": 5,
+          "odds": 300000
+        },
+        {
+          "rank": 3,
+          "name": "チョコケーキ",
+          "quantity": 3,
+          "odds": 9600000
+        }
+      ]
+    }
+  ]
+}

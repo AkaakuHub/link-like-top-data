@@ -1,0 +1,24 @@
+{
+  "select_ticket_list": [
+    {
+      "exchange_ticket_name": "【TRY TRY SELECT!!!】SRセレクトチケット",
+      "cards": [
+        {
+          "rarity": "SR",
+          "name": "Pleasure Feather",
+          "description": "乙宗 梢"
+        },
+        {
+          "rarity": "SR",
+          "name": "ハッピー至上主義！",
+          "description": "日野下 花帆"
+        },
+        {
+          "rarity": "SR",
+          "name": "Pleasure Feather",
+          "description": "村野 さやか"
+        }
+      ]
+    }
+  ]
+}

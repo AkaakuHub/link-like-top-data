@@ -1,0 +1,54 @@
+{
+  "select_ticket_list": [
+    {
+      "exchange_ticket_name": "【Dream Believers】URセレクトチケット（104期）",
+      "cards": [
+        {
+          "rarity": "UR",
+          "name": "Dream Believers",
+          "description": "日野下花帆"
+        },
+        {
+          "rarity": "UR",
+          "name": "Dream Believers",
+          "description": "乙宗梢"
+        },
+        {
+          "rarity": "UR",
+          "name": "Dream Believers",
+          "description": "村野さやか"
+        },
+        {
+          "rarity": "UR",
+          "name": "Dream Believers",
+          "description": "夕霧綴理"
+        },
+        {
+          "rarity": "UR",
+          "name": "Dream Believers",
+          "description": "大沢瑠璃乃"
+        },
+        {
+          "rarity": "UR",
+          "name": "Dream Believers",
+          "description": "藤島慈"
+        },
+        {
+          "rarity": "UR",
+          "name": "Dream Believers",
+          "description": "百生 吟子"
+        },
+        {
+          "rarity": "UR",
+          "name": "Dream Believers",
+          "description": "徒町 小鈴"
+        },
+        {
+          "rarity": "UR",
+          "name": "Dream Believers",
+          "description": "安養寺 姫芽"
+        }
+      ]
+    }
+  ]
+}

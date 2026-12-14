@@ -1,0 +1,39 @@
+{
+  "select_ticket_list": [
+    {
+      "exchange_ticket_name": "【蓮ノ空歌留多】URセレクトチケット",
+      "cards": [
+        {
+          "rarity": "UR",
+          "name": "蓮ノ空歌留多",
+          "description": "日野下 花帆"
+        },
+        {
+          "rarity": "UR",
+          "name": "蓮ノ空歌留多",
+          "description": "村野 さやか"
+        },
+        {
+          "rarity": "UR",
+          "name": "蓮ノ空歌留多",
+          "description": "大沢 瑠璃乃"
+        },
+        {
+          "rarity": "UR",
+          "name": "蓮ノ空歌留多",
+          "description": "乙宗 梢"
+        },
+        {
+          "rarity": "UR",
+          "name": "蓮ノ空歌留多",
+          "description": "夕霧 綴理"
+        },
+        {
+          "rarity": "UR",
+          "name": "蓮ノ空歌留多",
+          "description": "藤島 慈"
+        }
+      ]
+    }
+  ]
+}

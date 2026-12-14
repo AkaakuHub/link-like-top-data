@@ -1,0 +1,879 @@
+{
+  "title": "2024 WINTER LIMITED COLLECTION PREMIUM",
+  "giftless": true,
+  "paidlimited": true,
+  "notice": "{\"mainTitle\":\"2024 WINTER LIMITED COLLECTION PREMIUMに関する諸注意\",\"mainMessages\":[\"・本ガチャは有償SIsCaだけで引くことができ、URおよびSRカードは2023年度および2024年度のWINTER LIMITEDのみ排出されます。\",\"・本ガチャの10枚目がUR確定となります。\",\"・WINTER LIMITEDのカードは本ガチャ開催期間中限定の提供となります。\",\"　※今後、予告なく再登場する場合があります。\",\"・本ガチャでは「引き換えPt.」を獲得できません。\",\"・本ガチャでは「ギフトボーナス」は付与されません。\"],\"noteTitle\":\"諸注意\",\"noteMessages\":[\"・期間および内容は予告なく変更される場合があります。\",\"・表示されている提供割合は、\",\"　表示上小数点第3位以下を切り捨てしているため、\",\"　すべてを合算しても100%にならない場合があります。\",\"・ガチャは1回ごとに提供割合に基づいて抽選を行います。\",\"　そのため、提供割合1%のカードが100回中1回必ず獲得できるわけではありません。\",\"・ガチャで出現するカードの提供割合は、カードによって異なります。\",\"・本ガチャで既に所持しているカードが排出された場合、\",\"　そのカードは自動的に「ペタルコイン」と「同カードの解放Pt.」に変換されます。\",\"　このため同じカードは複数所持することができません。\",\"・通信状況やガチャを引くタイミングによっては、\",\"　表示が乱れたりエラーとなったりする場合がありますが、\",\"　SIsCaが消費されていればカードの獲得は正常に完了しています。\"],\"guaranteeMessages\":[\"本ガチャでは獲得できません。\"],\"limitBreakMessages\":[\"本ガチャで既に所持しているカードが排出された場合、\",\"そのカードは 自動的に「解放Pt.」 と「ペタルコイン」 に変換されます。\",\"それぞれ、所持数上限に達している場合には獲得できません。\",\"※カードごとの解放 Pt.の所持数上限: 9,999\",\"※ペタルコインの所持数上限:999,999,999\"],\"giftBonusMessages\":[\"本ガチャでは付与されません。\"]}",
+  "rates": [
+    {
+      "min": 1,
+      "max": 9,
+      "rarities": [
+        {
+          "name": "UR",
+          "odds": 300000
+        },
+        {
+          "name": "SR",
+          "odds": 1800000
+        },
+        {
+          "name": "R",
+          "odds": 7900000
+        }
+      ],
+      "cards": [
+        {
+          "rarity": "UR",
+          "name": "冬のおくりもの",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 12000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "冬のおくりもの",
+          "description": "藤島 慈",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 12000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "Secret Christmas",
+          "description": "村野 さやか",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 12000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "Secret Christmas",
+          "description": "藤島 慈",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 12000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "Link to the FUTURE",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 12000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "Link to the FUTURE",
+          "description": "大沢 瑠璃乃",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 12000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "Special Thanks",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 12000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "青とシャボン",
+          "description": "村野 さやか",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 12000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "Colorfulness",
+          "description": "大沢 瑠璃乃",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 12000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "ハッピー至上主義！",
+          "description": "藤島 慈",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 12000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "KEY of Like！",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 12000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "KEY of Like！",
+          "description": "藤島 慈",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 12000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "AURORA FLOWER",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 12000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "AURORA FLOWER",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 12000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "AURORA FLOWER",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 12000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "AURORA FLOWER",
+          "description": "村野 さやか",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 12000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "AURORA FLOWER",
+          "description": "大沢 瑠璃乃",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 12000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "AURORA FLOWER",
+          "description": "百生 吟子",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 12000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "AURORA FLOWER",
+          "description": "徒町 小鈴",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 12000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "全方位キュン♡",
+          "description": "安養寺 姫芽",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 12000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "全方位キュン♡",
+          "description": "藤島 慈",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 12000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "ユメワズライ",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 12000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "ユメワズライ",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 12000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "COMPASS",
+          "description": "徒町 小鈴",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 12000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "COMPASS",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 12000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "冬のおくりもの",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 138461,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "冬のおくりもの",
+          "description": "大沢 瑠璃乃",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 138461,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "Secret Christmas",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 138461,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "Secret Christmas",
+          "description": "大沢 瑠璃乃",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 138461,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "Link to the FUTURE",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 138461,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "Link to the FUTURE",
+          "description": "藤島 慈",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 138461,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "Eisprinzessin",
+          "description": "村野 さやか",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 138462,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "Eisritter",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 138462,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "Special Thanks",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 138462,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "青とシャボン",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 138462,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "ハッピー至上主義！",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 138462,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "Pleasure Feather",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 138462,
+          "IsParallel": false
+        },
+        {
+          "rarity": "SR",
+          "name": "全方位キュン♡",
+          "description": "大沢 瑠璃乃",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 138462,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "オーロラスカイ",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 263333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "オーロラスカイ",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 263333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "オーロラスカイ",
+          "description": "村野 さやか",
+          "pickup": false,
+          "limited": null,
+          "odds": 263333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "オーロラスカイ",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": null,
+          "odds": 263333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "オーロラスカイ",
+          "description": "大沢 瑠璃乃",
+          "pickup": false,
+          "limited": null,
+          "odds": 263333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "オーロラスカイ",
+          "description": "藤島 慈",
+          "pickup": false,
+          "limited": null,
+          "odds": 263333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "華紺青",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 263333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "華紺青",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 263333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "華紺青",
+          "description": "村野 さやか",
+          "pickup": false,
+          "limited": null,
+          "odds": 263333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "華紺青",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": null,
+          "odds": 263333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "華紺青",
+          "description": "大沢 瑠璃乃",
+          "pickup": false,
+          "limited": null,
+          "odds": 263333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "華紺青",
+          "description": "藤島 慈",
+          "pickup": false,
+          "limited": null,
+          "odds": 263333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "レインボーシフォン",
+          "description": "百生 吟子",
+          "pickup": false,
+          "limited": null,
+          "odds": 263333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "レインボーシフォン",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 263333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "レインボーシフォン",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 263333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "レインボーシフォン",
+          "description": "徒町 小鈴",
+          "pickup": false,
+          "limited": null,
+          "odds": 263333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "レインボーシフォン",
+          "description": "村野 さやか",
+          "pickup": false,
+          "limited": null,
+          "odds": 263333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "レインボーシフォン",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": null,
+          "odds": 263333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "レインボーシフォン",
+          "description": "安養寺 姫芽",
+          "pickup": false,
+          "limited": null,
+          "odds": 263333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "レインボーシフォン",
+          "description": "大沢 瑠璃乃",
+          "pickup": false,
+          "limited": null,
+          "odds": 263333,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "レインボーシフォン",
+          "description": "藤島 慈",
+          "pickup": false,
+          "limited": null,
+          "odds": 263334,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "室咲格子",
+          "description": "百生 吟子",
+          "pickup": false,
+          "limited": null,
+          "odds": 263334,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "室咲格子",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": null,
+          "odds": 263334,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "室咲格子",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": null,
+          "odds": 263334,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "室咲格子",
+          "description": "徒町 小鈴",
+          "pickup": false,
+          "limited": null,
+          "odds": 263334,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "室咲格子",
+          "description": "村野 さやか",
+          "pickup": false,
+          "limited": null,
+          "odds": 263334,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "室咲格子",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": null,
+          "odds": 263334,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "室咲格子",
+          "description": "安養寺 姫芽",
+          "pickup": false,
+          "limited": null,
+          "odds": 263334,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "室咲格子",
+          "description": "大沢 瑠璃乃",
+          "pickup": false,
+          "limited": null,
+          "odds": 263334,
+          "IsParallel": false
+        },
+        {
+          "rarity": "R",
+          "name": "室咲格子",
+          "description": "藤島 慈",
+          "pickup": false,
+          "limited": null,
+          "odds": 263334,
+          "IsParallel": false
+        }
+      ],
+      "items": []
+    },
+    {
+      "min": 10,
+      "max": 10,
+      "rarities": [
+        {
+          "name": "UR",
+          "odds": 10000000
+        }
+      ],
+      "cards": [
+        {
+          "rarity": "UR",
+          "name": "冬のおくりもの",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 400000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "冬のおくりもの",
+          "description": "藤島 慈",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 400000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "Secret Christmas",
+          "description": "村野 さやか",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 400000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "Secret Christmas",
+          "description": "藤島 慈",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 400000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "Link to the FUTURE",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 400000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "Link to the FUTURE",
+          "description": "大沢 瑠璃乃",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 400000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "Special Thanks",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 400000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "青とシャボン",
+          "description": "村野 さやか",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 400000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "Colorfulness",
+          "description": "大沢 瑠璃乃",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 400000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "ハッピー至上主義！",
+          "description": "藤島 慈",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 400000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "KEY of Like！",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 400000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "KEY of Like！",
+          "description": "藤島 慈",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 400000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "AURORA FLOWER",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 400000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "AURORA FLOWER",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 400000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "AURORA FLOWER",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 400000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "AURORA FLOWER",
+          "description": "村野 さやか",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 400000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "AURORA FLOWER",
+          "description": "大沢 瑠璃乃",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 400000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "AURORA FLOWER",
+          "description": "百生 吟子",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 400000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "AURORA FLOWER",
+          "description": "徒町 小鈴",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 400000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "全方位キュン♡",
+          "description": "安養寺 姫芽",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 400000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "全方位キュン♡",
+          "description": "藤島 慈",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 400000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "ユメワズライ",
+          "description": "日野下 花帆",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 400000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "ユメワズライ",
+          "description": "乙宗 梢",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 400000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "COMPASS",
+          "description": "徒町 小鈴",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 400000,
+          "IsParallel": false
+        },
+        {
+          "rarity": "UR",
+          "name": "COMPASS",
+          "description": "夕霧 綴理",
+          "pickup": false,
+          "limited": "winter",
+          "odds": 400000,
+          "IsParallel": false
+        }
+      ],
+      "items": []
+    }
+  ]
+}
